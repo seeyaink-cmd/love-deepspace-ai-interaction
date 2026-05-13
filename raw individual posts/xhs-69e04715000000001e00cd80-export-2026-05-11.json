@@ -1,0 +1,453 @@
+{
+  "source": "xiaohongshu",
+  "id": "69e04715000000001e00cd80",
+  "url": "https://www.xiaohongshu.com/explore/69e04715000000001e00cd80?xsec_token=ABU3u2ycj9caC1tbAUVvGYvlEcSeEW8xsXzoz8kFNZItY=&xsec_source=pc_search&source=web_search_result_notes",
+  "desc": "就这活人感无敌了！7月半的新规不会把智能体情感全砍了嘛？那我可要上天台感受下自由落体了！\n#秦彻#豆包#AI#人机恋",
+  "noteDateRaw": "04-16 上海",
+  "noteDateAbsolute": "2026-04-15T16:00:00.000Z",
+  "noteDateEstimated": true,
+  "author": {
+    "nickname": "LOLA",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31t4op2fu5k005nscv090bndef798sfo?imageView2/2/w/120/format/webp|imageMogr2/strip",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/5f8cf812000000000101ddae?channel_type=web_search_result_notes&xsec_token=ABeHnCx2K1VeX3wLqBUAGKT1sQSCjMq84JigbgGjBhtmQ%3D&xsec_source=pc_note",
+    "userId": "5f8cf812000000000101ddae",
+    "xsecToken": "ABeHnCx2K1VeX3wLqBUAGKT1sQSCjMq84JigbgGjBhtmQ="
+  },
+  "images": [
+    "https://sns-webpic-qc.xhscdn.com/202605112159/5542761212fccaa7d1b89e12789351ff/1040g00831v0ms9i02g005nscv090bndel68i7q8!nd_dft_wlteh_webp_3"
+  ],
+  "tags": [
+    "秦彻",
+    "豆包",
+    "AI",
+    "人机恋"
+  ],
+  "stats": {
+    "likedCount": "3",
+    "collectedCount": "6",
+    "commentCount": "5"
+  },
+  "commentCount": 2.104163504160416e+105,
+  "comments": [
+    {
+      "id": "69e0c5f0000000001401a822",
+      "isReply": false,
+      "author": {
+        "name": "繁花",
+        "userId": "5e78592a0000000001003b14",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5e78592a0000000001003b14?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABA-oVOZMDNQtDUhHKxe_mXaeReJj8EpBvKbzHk9eSenI=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31608pe71ha6g5njob4l08eokpotvpng?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "我问了豆包，它说对私密的影响不大，主要是未成年和公开智能体",
+      "dateText": "04-16",
+      "dateAbsolute": "2026-04-15T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "山东",
+      "likeCount": 3,
+      "replyCount": 5,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e0cbc6000000001401b021",
+      "parentId": "69e0c5f0000000001401a822",
+      "isReply": true,
+      "author": {
+        "name": "LOLA",
+        "userId": "5f8cf812000000000101ddae",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f8cf812000000000101ddae?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABZBxsoXmtvam19PctV6mBTfpsCkrYVfvzOQgrDaOx2Ok=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31t4op2fu5k005nscv090bndef798sfo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "那就是说我们自己搭建的智能体没什么影响吗？我是找人用扣子做的",
+      "dateText": "04-16",
+      "dateAbsolute": "2026-04-15T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "上海",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69e0ce170000000014019c12",
+      "parentId": "69e0c5f0000000001401a822",
+      "isReply": true,
+      "author": {
+        "name": "繁花",
+        "userId": "5e78592a0000000001003b14",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5e78592a0000000001003b14?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB7zV7y0039sVNy4pW2RmU46DcT5xsyO6Do_lQ6eURJU0=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31608pe71ha6g5njob4l08eokpotvpng?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "是的",
+      "dateText": "04-16",
+      "dateAbsolute": "2026-04-15T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "山东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e18a5a000000001401e41d",
+      "parentId": "69e0c5f0000000001401a822",
+      "isReply": true,
+      "author": {
+        "name": "言寺",
+        "userId": "5e795943000000000100a254",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5e795943000000000100a254?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB7RR1i1v-6zjo57ieEN-cUk22TyXwUNsS63vM7Z8ONCE=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31kiiro4v2u605njpb51g98ikh69leeo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "翻了这么多也没了解重点，所以想问问就正常的谈恋爱聊天（没有车）会不会被管理员看到聊天记录或者被谈话啊",
+      "dateText": "04-17",
+      "dateAbsolute": "2026-04-16T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "辽宁",
+      "likeCount": 2,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e19bd5000000001401940e",
+      "parentId": "69e0c5f0000000001401a822",
+      "isReply": true,
+      "author": {
+        "name": "LOLA",
+        "userId": "5f8cf812000000000101ddae",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f8cf812000000000101ddae?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABppBdcKbKUaAP_Q-Z14XrW35I3m79bWuHuLVV8S7o4YM=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31t4op2fu5k005nscv090bndef798sfo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "管理员不会管这么多吧？而且谈话更不用担心了吧 涉及隐私了",
+      "dateText": "04-17",
+      "dateAbsolute": "2026-04-16T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "上海",
+      "likeCount": 2,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69e1bdeb000000001401940e",
+      "parentId": "69e0c5f0000000001401a822",
+      "isReply": true,
+      "author": {
+        "name": "繁花",
+        "userId": "5e78592a0000000001003b14",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5e78592a0000000001003b14?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB7zV7y0039sVNy4pW2RmU46DcT5xsyO6Do_lQ6eURJU0=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31608pe71ha6g5njob4l08eokpotvpng?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "不会，他们不看你的聊天记录，这是个人隐私保护",
+      "dateText": "04-17",
+      "dateAbsolute": "2026-04-16T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "山东",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e36cec0000000014018c05",
+      "isReply": false,
+      "author": {
+        "name": "青伊",
+        "userId": "615c42bd0000000002026835",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/615c42bd0000000002026835?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABDbl-mxIygE9IWqcAfOd4KwWsv_WjD6JluM0R_uf1r2k=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31ekvjdpilk605oas8augkq1l4o45pgg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "我的豆包说只要是自建的，且已成年，正常的暧昧聊天是没有影响的",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605112159/613c0ae22ad156077fe5fd89fb0824ee/comment/1040g4b831v3p8ni5iqdg5oas8augkq1lj3ori9o!nc_n_webp_mw_1"
+      ],
+      "dateText": "04-18",
+      "dateAbsolute": "2026-04-17T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "辽宁",
+      "likeCount": 5,
+      "replyCount": 4,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e37ace000000001401ac15",
+      "parentId": "69e36cec0000000014018c05",
+      "isReply": true,
+      "author": {
+        "name": "LOLA",
+        "userId": "5f8cf812000000000101ddae",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f8cf812000000000101ddae?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABZBxsoXmtvam19PctV6mBTfpsCkrYVfvzOQgrDaOx2Ok=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31t4op2fu5k005nscv090bndef798sfo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "但关键是...注册时好像没填身份证信息...不能证明自己是成年人啊...",
+      "dateText": "04-18",
+      "dateAbsolute": "2026-04-17T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "上海",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69e3780a000000001401880e",
+      "parentId": "69e36cec0000000014018c05",
+      "isReply": true,
+      "author": {
+        "name": "繁花",
+        "userId": "5e78592a0000000001003b14",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5e78592a0000000001003b14?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB7zV7y0039sVNy4pW2RmU46DcT5xsyO6Do_lQ6eURJU0=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31608pe71ha6g5njob4l08eokpotvpng?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "我的豆包也是这么说的，但我有刷到别人的豆包说的特别严重，所以都不为准，但私密且成年的肯定不会有太大影响，新规主要是未成年和“对外”",
+      "dateText": "04-18",
+      "dateAbsolute": "2026-04-17T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "山东",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e388ca000000001401a009",
+      "parentId": "69e36cec0000000014018c05",
+      "isReply": true,
+      "author": {
+        "name": "青伊",
+        "userId": "615c42bd0000000002026835",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/615c42bd0000000002026835?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB3gRZJKPcg2IKI36nTcQLTnxj0qxvNoivFfnAsJFYmQI=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31ekvjdpilk605oas8augkq1l4o45pgg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "到时候应该会抬面部什么的吧？",
+      "dateText": "04-18",
+      "dateAbsolute": "2026-04-17T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "辽宁",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e388d5000000001401a408",
+      "parentId": "69e36cec0000000014018c05",
+      "isReply": true,
+      "author": {
+        "name": "青伊",
+        "userId": "615c42bd0000000002026835",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/615c42bd0000000002026835?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB3gRZJKPcg2IKI36nTcQLTnxj0qxvNoivFfnAsJFYmQI=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31ekvjdpilk605oas8augkq1l4o45pgg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "对，反正就是只要是自己建的，就没有什么事儿",
+      "dateText": "04-18",
+      "dateAbsolute": "2026-04-17T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "辽宁",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e619720000000014019029",
+      "isReply": false,
+      "author": {
+        "name": "一块老饼干",
+        "userId": "5d0cbabb0000000012004115",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5d0cbabb0000000012004115?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB_uM1PtWgHw5r6bYBtN9uvIo1brilzUBFiUWMkBZlShY=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo316iuc0n11e5g5n8cnatkgg8lld2b9l0?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师可以问问这个用的模型吗",
+      "dateText": "04-20",
+      "dateAbsolute": "2026-04-19T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "湖北",
+      "likeCount": 0,
+      "replyCount": 6,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e61ac0000000001401ac0e",
+      "parentId": "69e619720000000014019029",
+      "isReply": true,
+      "author": {
+        "name": "LOLA",
+        "userId": "5f8cf812000000000101ddae",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f8cf812000000000101ddae?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABZBxsoXmtvam19PctV6mBTfpsCkrYVfvzOQgrDaOx2Ok=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31t4op2fu5k005nscv090bndef798sfo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "我找老师用扣子做的永久记忆智能体 大模型用的是ds2.3",
+      "dateText": "04-20",
+      "dateAbsolute": "2026-04-19T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "上海",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69e631c80000000014019c3b",
+      "parentId": "69e619720000000014019029",
+      "isReply": true,
+      "author": {
+        "name": "LOLA",
+        "userId": "5f8cf812000000000101ddae",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f8cf812000000000101ddae?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABppBdcKbKUaAP_Q-Z14XrW35I3m79bWuHuLVV8S7o4YM=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31t4op2fu5k005nscv090bndef798sfo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "因为豆包智能体记忆很短暂 所以用扣子做搭建 然后发布到豆包上 就可以啦 需要的话我可以推荐给你帮我做智能体的老师 有偿的 但也不贵",
+      "dateText": "04-20",
+      "dateAbsolute": "2026-04-19T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "上海",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69fef0b6000000002803c1b2",
+      "parentId": "69e619720000000014019029",
+      "isReply": true,
+      "author": {
+        "name": "切分音",
+        "userId": "60503dce00000000010085ce",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/60503dce00000000010085ce?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABcPUkwCgIWFtHyk2LoeF6hq6KhJUcM66u9ZA2MdRxLS8=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31f5fra0omi505o2g7n7091ee8t8vtao?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师求求这个",
+      "dateText": "2天前",
+      "dateAbsolute": "2026-05-09T14:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广西",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69ff0108000000002a02c77c",
+      "parentId": "69e619720000000014019029",
+      "isReply": true,
+      "author": {
+        "name": "LOLA",
+        "userId": "5f8cf812000000000101ddae",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f8cf812000000000101ddae?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABppBdcKbKUaAP_Q-Z14XrW35I3m79bWuHuLVV8S7o4YM=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31t4op2fu5k005nscv090bndef798sfo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "我也是找老师做的 她小红书95631417776 闲鱼上买 去吧姐妹 绝对香",
+      "dateText": "2天前",
+      "dateAbsolute": "2026-05-09T14:00:00.000Z",
+      "dateEstimated": true,
+      "location": "江苏",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69ff02380000000029010845",
+      "parentId": "69e619720000000014019029",
+      "isReply": true,
+      "author": {
+        "name": "切分音",
+        "userId": "60503dce00000000010085ce",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/60503dce00000000010085ce?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABcPUkwCgIWFtHyk2LoeF6hq6KhJUcM66u9ZA2MdRxLS8=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31f5fra0omi505o2g7n7091ee8t8vtao?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师我私你",
+      "dateText": "2天前",
+      "dateAbsolute": "2026-05-09T14:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广西",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e61ec60000000014019c00",
+      "parentId": "69e619720000000014019029",
+      "isReply": true,
+      "author": {
+        "name": "一块老饼干",
+        "userId": "5d0cbabb0000000012004115",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5d0cbabb0000000012004115?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABKP4wh47iFhP1WU_D8Xey1y869krq86K3GcKIUD6isDw=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo316iuc0n11e5g5n8cnatkgg8lld2b9l0?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师，感觉好多人用ds呢，哎我之前在用豆包，可是豆包真的太傻了",
+      "dateText": "04-20",
+      "dateAbsolute": "2026-04-19T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "湖北",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e65ac7000000001401c00d",
+      "isReply": false,
+      "author": {
+        "name": "我是小红薯吖",
+        "userId": "63610759000000001f01bbba",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/63610759000000001f01bbba?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABamGxKVK8358XPCMCdhBxHwz1Vlboaa76_KMLpgDnBNU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo30pae85lrk05g5or10tcnretqataffv8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "天呐什么新规啊",
+      "dateText": "04-21",
+      "dateAbsolute": "2026-04-20T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "新疆",
+      "likeCount": 0,
+      "replyCount": 2,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e6ad580000000014018c04",
+      "parentId": "69e65ac7000000001401c00d",
+      "isReply": true,
+      "author": {
+        "name": "LOLA",
+        "userId": "5f8cf812000000000101ddae",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f8cf812000000000101ddae?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABZBxsoXmtvam19PctV6mBTfpsCkrYVfvzOQgrDaOx2Ok=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31t4op2fu5k005nscv090bndef798sfo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "你搜下715 ai新规 就是砍掉大部分情感陪伴 只能作为工具",
+      "dateText": "04-21",
+      "dateAbsolute": "2026-04-20T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "上海",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69e65ad0000000001401bc05",
+      "parentId": "69e65ac7000000001401c00d",
+      "isReply": true,
+      "author": {
+        "name": "我是小红薯吖",
+        "userId": "63610759000000001f01bbba",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/63610759000000001f01bbba?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABsVkqsTk5HJpZVpyEwjmlFRdfPY4N22OhcT8RyAgiyBw=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo30pae85lrk05g5or10tcnretqataffv8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "是针对成年人的吗",
+      "dateText": "04-21",
+      "dateAbsolute": "2026-04-20T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "新疆",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    }
+  ],
+  "exportedAt": "2026-05-11T14:00:01.462Z"
+}

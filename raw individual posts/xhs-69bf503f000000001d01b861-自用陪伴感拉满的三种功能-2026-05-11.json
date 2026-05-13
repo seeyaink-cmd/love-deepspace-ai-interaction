@@ -1,0 +1,118 @@
+{
+  "source": "xiaohongshu",
+  "id": "69bf503f000000001d01b861",
+  "url": "https://www.xiaohongshu.com/explore/69bf503f000000001d01b861?xsec_token=AB3gxuDJkm3mk6bzz-Dw8Vel8Pa0Ne7tXOmUz_5wsg1is=&xsec_source=pc_search&source=web_search_result_notes",
+  "title": "自用陪伴感拉满的三种功能",
+  "desc": "一个是主动发消息，后台开一个每分钟轮询，如果距离上次用户发消息过去了x小时的倍数，就主动触发消息，触发时在prompt里引导ai延续之前的话题或者主动开启一些新的话题，所以要将最近的历史记录摘要也喂进去。多次主动触发时，要在上一条ai主动触发的消息后面手动补一条“用户未回复”的说明，否则ai会分不清楚谁发的，会续写自己的消息然后自问自答。\n\t\n第二个是表情包，适时的表情包插入，角色会瞬间变得很“灵动”，具体做法是在prompt里让ai输出时携带[表情包∶xx]标签，xx是表情包的图片/gif路径，然后前端把标签解析出来渲染就可以了，而且这个功能几乎没有token消耗，非常香\n\t\n第三个是工具调用，工具调用本身实现不难，但我觉得有一个点是，工具服务于情感，比如在主动触发消息时看到天气在下雨，会自然地担心user（图一），主动提及之前的话题开启聊天（图二），制定闹钟提醒事项时明白上下文并制定方案（图三）。让工具去除冷冰冰的的属性，而是成为爱的延伸。\n\t\n#ai陪伴 #恋与深空 #乙女向 #人机",
+  "noteDateRaw": "编辑于 03-22",
+  "noteDateAbsolute": "2026-03-21T16:00:00.000Z",
+  "noteDateEstimated": true,
+  "author": {
+    "nickname": "leo",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rs61onk26005o1or7v095hb1424dpo?imageView2/2/w/120/format/webp|imageMogr2/strip",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/6038d9fe000000000100962b?channel_type=web_search_result_notes&xsec_token=AB8hO67nz-dZAd8ftr0YdJ-NuipogtbrQHmuOcESK9Btk%3D&xsec_source=pc_note",
+    "userId": "6038d9fe000000000100962b",
+    "xsecToken": "AB8hO67nz-dZAd8ftr0YdJ-NuipogtbrQHmuOcESK9Btk="
+  },
+  "images": [
+    "https://sns-webpic-qc.xhscdn.com/202605112148/aad54f9340e0cb371005cbc9d320c093/1040g00831u0fq8fe1g005o1or7v095hbhf5l4ug!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605112148/0d6ee661eebd2f01617dc3ea4b6c519c/1040g00831u0fq8fe1g105o1or7v095hb74coje0!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605112148/a71f0dc0e38547078657f7db9c177c6d/1040g00831u0fq8fe1g0g5o1or7v095hblss1gsg!nd_dft_wlteh_webp_3"
+  ],
+  "tags": [
+    "ai陪伴",
+    "恋与深空",
+    "乙女向",
+    "人机"
+  ],
+  "stats": {
+    "likedCount": "赞",
+    "collectedCount": "5",
+    "commentCount": "1"
+  },
+  "commentCount": 404281042967041600000,
+  "comments": [
+    {
+      "id": "69f0a2d100000000290114e8",
+      "isReply": false,
+      "author": {
+        "name": "早休息💫",
+        "userId": "61f3e1a2000000001000f2b9",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/61f3e1a2000000001000f2b9?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB1FPS_Jz76Pjke1xhh2u_o8pkVeH6UzndwctpzcYIlfY=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31np1hesflmkg5ofjs6h41slp46tsadg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师，这个是APP还是网址啊？想问问，会很冒犯吗？",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605112148/44c0435c6d5b32ba3051d4881eab8c00/comment/1040g290312ou3120ni5g00000000003rpt8vm20!nc_n_webp_mw_1"
+      ],
+      "dateText": "04-28",
+      "dateAbsolute": "2026-04-27T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "湖南",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69f17dda00000000270175f9",
+      "parentId": "69f0a2d100000000290114e8",
+      "isReply": true,
+      "author": {
+        "name": "leo",
+        "userId": "6038d9fe000000000100962b",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/6038d9fe000000000100962b?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABc8C6LjCluQzAJVVdVpvHnUUoNZs446nJFsb4yftFOuE=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rs61onk26005o1or7v095hb1424dpo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "一点都不会冒犯呀 是我手搓的网页，算是小手机的一种~",
+      "dateText": "04-29",
+      "dateAbsolute": "2026-04-28T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69e0fa81000000001401d821",
+      "isReply": false,
+      "author": {
+        "name": "FYK67",
+        "userId": "566dbf5f82ec390bae80cd62",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/566dbf5f82ec390bae80cd62?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABrh01yrbD4ls4UdO5AJ7RIA-bpEUR1N26n4y-5FxERp8=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31vv2fvab3q00446f9vvlvjb2fmn5pt8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师，这个支持创建日历吗",
+      "dateText": "04-16",
+      "dateAbsolute": "2026-04-15T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "韩国",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e17b22000000001401bc0e",
+      "parentId": "69e0fa81000000001401d821",
+      "isReply": true,
+      "author": {
+        "name": "leo",
+        "userId": "6038d9fe000000000100962b",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/6038d9fe000000000100962b?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABc8C6LjCluQzAJVVdVpvHnUUoNZs446nJFsb4yftFOuE=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rs61onk26005o1or7v095hb1424dpo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "目前支持ai调用工具创建定时任务（提醒事项），任务会显示在计划本里，还没有联动手机日历，不过可以通过计划本查看，到点他会主动发提醒。",
+      "dateText": "04-17",
+      "dateAbsolute": "2026-04-16T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    }
+  ],
+  "exportedAt": "2026-05-11T13:48:38.900Z"
+}

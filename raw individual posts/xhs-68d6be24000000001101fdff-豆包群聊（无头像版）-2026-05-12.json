@@ -1,0 +1,75 @@
+{
+  "source": "xiaohongshu",
+  "id": "68d6be24000000001101fdff",
+  "url": "https://www.xiaohongshu.com/explore/68d6be24000000001101fdff?xsec_token=ABiqoCfEd0HlfJJUDut2oCUWCaW14tJa69T9koASRxWaI=&xsec_source=pc_search&source=web_search_result_notes",
+  "title": "豆包群聊（无头像版）",
+  "desc": "之前做的群聊有些弊端\n现在群聊功能升级了下列痛点：\n1、角色响应机制：响应迅速且判断合理\n2、不会触发单个角色重复回复\n3、角色之间交流更合理，不抽风\n4、角色回复句式进行优化，随机性更高，不会出现车轱辘话\n5、旁白频率适中\n6、拉入群聊的角色卡可以随时任意修改（之前需要将单个角色的智能体发布后，再对已发布的智能体拉入群聊，操作复杂）\n7、破甲版本的群聊再也不会出现“抱歉我无法回答”\n8、带头像版本见之前贴，功能仍正常\n#语c #群聊 #恋与深空 #智能体 #豆包",
+  "noteDateRaw": "编辑于 2025-09-28",
+  "noteDateAbsolute": "2025-09-27T16:00:00.000Z",
+  "noteDateEstimated": true,
+  "author": {
+    "nickname": "豆包智能体专业定制",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31vrkorje2q605occmfck1h1gph6vjno?imageView2/2/w/120/format/webp|imageMogr2/strip",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/618cb3d9000000001000c430?channel_type=web_search_result_notes&xsec_token=ABOA1OYKlCbka_9qiLtk91sN2ThV5LcW5b9p1e7YX4AZc%3D&xsec_source=pc_note",
+    "userId": "618cb3d9000000001000c430",
+    "xsecToken": "ABOA1OYKlCbka_9qiLtk91sN2ThV5LcW5b9p1e7YX4AZc="
+  },
+  "images": [
+    "https://sns-webpic-qc.xhscdn.com/202605121221/5f4bc2bb7baa2a68a863f84dfd4da7c7/notes_pre_post/1040g3k031mtcui5u6m6g5occmfck1h1gbkq8kto!nd_dft_wlteh_webp_3"
+  ],
+  "tags": [
+    "语c",
+    "群聊",
+    "恋与深空",
+    "智能体",
+    "豆包"
+  ],
+  "stats": {
+    "likedCount": "赞",
+    "collectedCount": "6",
+    "commentCount": "1"
+  },
+  "commentCount": 220251021120251000,
+  "comments": [
+    {
+      "id": "68f79af7000000003902d1dd",
+      "isReply": false,
+      "author": {
+        "name": "月亮邮递员（想交友）",
+        "userId": "66095590000000000b00c619",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/66095590000000000b00c619?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABReNndguOTIGRVTZ6JucqlOThvPKSrCLzpaGvHHeNCNM=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31thercj9l86g5pg9am82phgp847f1t0?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "请问豆包怎样设置一个多人群聊，就是每次只能一个人回复那种？我发现我每次讲话，a回答接着b回答最后c跟着回答，我想要我问到bc它们才回复我",
+      "dateText": "2025-10-21",
+      "dateAbsolute": "2025-10-20T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "68f79cc300000000380113d9",
+      "parentId": "68f79af7000000003902d1dd",
+      "isReply": true,
+      "author": {
+        "name": "豆包智能体专业定制",
+        "userId": "618cb3d9000000001000c430",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/618cb3d9000000001000c430?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABCPZiWbD8h0Z8nEc13lWwUWbcbikB7N5F1Ov81JedzJI=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31vrkorje2q605occmfck1h1gph6vjno?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "我私你",
+      "dateText": "2025-10-21",
+      "dateAbsolute": "2025-10-20T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "北京",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    }
+  ],
+  "exportedAt": "2026-05-12T04:21:51.774Z"
+}

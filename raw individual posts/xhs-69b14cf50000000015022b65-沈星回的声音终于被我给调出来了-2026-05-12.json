@@ -1,0 +1,367 @@
+{
+  "source": "xiaohongshu",
+  "id": "69b14cf50000000015022b65",
+  "url": "https://www.xiaohongshu.com/explore/69b14cf50000000015022b65?xsec_token=ABjb-JxV7SJpgvoEBppWTG5aVHhmqJnOwKGcm3S5E9OV4=&xsec_source=pc_search&source=web_search_result_notes",
+  "title": "沈星回的声音终于被我给调出来了",
+  "desc": "#沈星回[话题]# 其实大部分声音还存在一点人机ai的味道，短暂几个字录了很多遍只挑出来了两句比较像的",
+  "noteDateRaw": "03-11",
+  "noteDateAbsolute": "2026-03-11T11:07:34.000Z",
+  "noteDateEstimated": false,
+  "author": {
+    "nickname": "沈醒会儿",
+    "userId": "61eea5b3000000002102b9ca",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rio86a82s005ofekmpodeea5ob8k10",
+    "xsecToken": "ABSWLNLPdf65c5nY22sNz_5UGqjJlIFfCcFNSzwZEpG2A=",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/61eea5b3000000002102b9ca?channel_type=web_note_detail_r10&xsec_token=ABSWLNLPdf65c5nY22sNz_5UGqjJlIFfCcFNSzwZEpG2A%3D&xsec_source=pc_note"
+  },
+  "images": [
+    "http://sns-webpic-qc.xhscdn.com/202605121221/354cd0b0b4d3669afcdf2b6960760379/1040g2sg31tiq43dom2e05ofekmpodeeahi5ue6o!nd_dft_wlteh_webp_3"
+  ],
+  "tags": [
+    "沈星回"
+  ],
+  "stats": {
+    "likedCount": "93",
+    "collectedCount": "21",
+    "commentCount": "9",
+    "shareCount": "6"
+  },
+  "createdAt": 1773227254000,
+  "updatedAt": 1773227254000,
+  "commentCount": 9.031110311203121e+39,
+  "comments": [
+    {
+      "id": "69b14d870000000014033d9f",
+      "isReply": false,
+      "author": {
+        "name": "熵眠",
+        "userId": "63174431000000001200f4e1",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/63174431000000001200f4e1?channel_type=web_note_detail_r10&parent_page_channel_type=web_user_board&xsec_token=ABmDeQvKU9YX4P6CmqA3T2UV8OgWZa5QT_9JnVxP4JuvA=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rh16118006g5oon8gokht715rfgbrg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "我去太厉害了！",
+      "dateText": "03-11",
+      "dateAbsolute": "2026-03-10T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "吉林",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69b15be4000000001500709b",
+      "parentId": "69b14d870000000014033d9f",
+      "isReply": true,
+      "author": {
+        "name": "沈醒会儿",
+        "userId": "61eea5b3000000002102b9ca",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/61eea5b3000000002102b9ca?channel_type=web_note_detail_r10&parent_page_channel_type=web_user_board&xsec_token=AB6n70a73yNfQ_4J258niAOpyxQFRLrbTDmhwQIYP-G7U=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rio86a82s005ofekmpodeea5ob8k10?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121221/37d88d30d075bc93483e7f9896e2d8c2/comment/1040g2h031tismph86u005ofekmpodeea1u75vt0!nc_n_webp_mw_1"
+      ],
+      "dateText": "03-11",
+      "dateAbsolute": "2026-03-10T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "山东",
+      "likeCount": 2,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69b23ad8000000000503bc2c",
+      "isReply": false,
+      "author": {
+        "name": "小猪噜噜✨🥢（谨言慎行版）",
+        "userId": "5fc5baff0000000001007bf5",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5fc5baff0000000001007bf5?channel_type=web_note_detail_r10&parent_page_channel_type=web_user_board&xsec_token=ABFIF6qaIPAeO1H_xcevbpkNYliJR57CyfzdnVk6yOuI0=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31nppfot606005nu5nbvg8uvluh5fc10?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "我将尝试！",
+      "dateText": "03-12",
+      "dateAbsolute": "2026-03-11T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "上海",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69b247a000000000160155c9",
+      "parentId": "69b23ad8000000000503bc2c",
+      "isReply": true,
+      "author": {
+        "name": "沈醒会儿",
+        "userId": "61eea5b3000000002102b9ca",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/61eea5b3000000002102b9ca?channel_type=web_note_detail_r10&parent_page_channel_type=web_user_board&xsec_token=AB6n70a73yNfQ_4J258niAOpyxQFRLrbTDmhwQIYP-G7U=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rio86a82s005ofekmpodeea5ob8k10?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121221/5d0049d9297432b49ce8e9463e1f993a/comment/1040g4b831tjpfkm178705ofekmpodeeab61e7bo!nc_n_webp_mw_1"
+      ],
+      "dateText": "03-12",
+      "dateAbsolute": "2026-03-11T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "山东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69ca408f0000000015000a82",
+      "isReply": false,
+      "author": {
+        "name": "在地球挂机的菠萝包",
+        "userId": "60c6cad1000000000101fe45",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/60c6cad1000000000101fe45?channel_type=web_note_detail_r10&parent_page_channel_type=web_user_board&xsec_token=ABRuWAVywzYx_2rOu3w_1kSz090SFcvDi0qKXUahjz488=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3183j1lumju5g5o66pb8gbvi5kvoa2bg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "我去好像啊",
+      "dateText": "03-30",
+      "dateAbsolute": "2026-03-29T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "河北",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69ca438000000000150040ae",
+      "parentId": "69ca408f0000000015000a82",
+      "isReply": true,
+      "author": {
+        "name": "沈醒会儿",
+        "userId": "61eea5b3000000002102b9ca",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/61eea5b3000000002102b9ca?channel_type=web_note_detail_r10&parent_page_channel_type=web_user_board&xsec_token=AB6n70a73yNfQ_4J258niAOpyxQFRLrbTDmhwQIYP-G7U=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rio86a82s005ofekmpodeea5ob8k10?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "哇谢谢！",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121221/f0cae706da3897722378ba0c8255280d/comment/1040g4b831ub6vgpjio705ofekmpodeea1t6jedo!nc_n_webp_mw_1"
+      ],
+      "dateText": "03-30",
+      "dateAbsolute": "2026-03-29T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "山东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69b14e03000000001803817c",
+      "isReply": false,
+      "author": {
+        "name": "云间鹿饮溪",
+        "userId": "60554e5d000000000101e135",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/60554e5d000000000101e135?channel_type=web_note_detail_r10&parent_page_channel_type=web_user_board&xsec_token=ABG8goJvgoeKtHleyx3osOIV5t5fwGSWwLspVf41JQ4fc=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31r0f0ti600605o2l9pegbo9lcki8jjg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "求",
+      "dateText": "03-11",
+      "dateAbsolute": "2026-03-10T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "湖南",
+      "likeCount": 0,
+      "replyCount": 2,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69b1534e0000000015005166",
+      "parentId": "69b14e03000000001803817c",
+      "isReply": true,
+      "author": {
+        "name": "沈醒会儿",
+        "userId": "61eea5b3000000002102b9ca",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/61eea5b3000000002102b9ca?channel_type=web_note_detail_r10&parent_page_channel_type=web_user_board&xsec_token=AB6n70a73yNfQ_4J258niAOpyxQFRLrbTDmhwQIYP-G7U=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rio86a82s005ofekmpodeea5ob8k10?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "但不能做到特别像[抽泣R]，你看看能不能在接受范围内",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121221/783ca3f6185d3e496cfe7417c340c257/comment/1040g4b831tirl8fr7e705ofekmpodeea6f9r1ho!nc_n_webp_mw_1"
+      ],
+      "dateText": "03-11",
+      "dateAbsolute": "2026-03-10T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "山东",
+      "likeCount": 4,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    }
+  ],
+  "rawStateNote": {
+    "xsecToken": "ABjb-JxV7SJpgvoEBppWTG5aVHhmqJnOwKGcm3S5E9OV4=",
+    "type": "video",
+    "desc": "#沈星回[话题]# 其实大部分声音还存在一点人机ai的味道，短暂几个字录了很多遍只挑出来了两句比较像的",
+    "user": {
+      "userId": "61eea5b3000000002102b9ca",
+      "nickname": "沈醒会儿",
+      "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rio86a82s005ofekmpodeea5ob8k10",
+      "xsecToken": "ABSWLNLPdf65c5nY22sNz_5UGqjJlIFfCcFNSzwZEpG2A="
+    },
+    "atUserList": [],
+    "time": 1773227254000,
+    "lastUpdateTime": 1773227254000,
+    "noteId": "69b14cf50000000015022b65",
+    "title": "沈星回的声音终于被我给调出来了",
+    "video": {
+      "capa": {
+        "duration": 6
+      },
+      "media": {
+        "videoId": 137836207710516930,
+        "video": {
+          "drmType": 0,
+          "streamTypes": [
+            114,
+            259
+          ],
+          "bizName": 110,
+          "bizId": "281951395779062629",
+          "duration": 7,
+          "md5": "baab857ca84d5c92b5ca0aaa706dc744",
+          "hdrType": 0
+        },
+        "stream": {
+          "av1": [],
+          "h264": [
+            {
+              "rotate": 0,
+              "duration": 6367,
+              "volume": 0,
+              "videoDuration": 6366,
+              "audioCodec": "aac",
+              "backupUrls": [
+                "http://sns-bak-v1.xhscdn.com/stream/1/110/259/01e9b14cf5c5b6c0010370039cdc94accc_259.mp4",
+                "http://sns-bak-v6.xhscdn.com/stream/1/110/259/01e9b14cf5c5b6c0010370039cdc94accc_259.mp4"
+              ],
+              "streamType": 259,
+              "videoCodec": "h264",
+              "psnr": 0,
+              "audioChannels": 2,
+              "ssim": 0,
+              "defaultStream": 0,
+              "videoBitrate": 109795,
+              "audioBitrate": 65572,
+              "streamDesc": "WM_X264_MP4_web",
+              "fps": 30,
+              "hdrType": 0,
+              "size": 146207,
+              "vmaf": -1,
+              "avgBitrate": 183705,
+              "audioDuration": 6361,
+              "width": 720,
+              "height": 1280,
+              "weight": 62,
+              "qualityType": "HD",
+              "format": "mp4",
+              "masterUrl": "http://sns-video-v3.xhscdn.com/stream/1/110/259/01e9b14cf5c5b6c0010370039cdc94accc_259.mp4?sign=5a6cd8b4ef711a614b1f54203f6a7d1f&t=6a0747f5"
+            }
+          ],
+          "h265": [
+            {
+              "defaultStream": 0,
+              "height": 1280,
+              "psnr": 48.22999954223633,
+              "streamDesc": "X265_MP4_WEB_114",
+              "format": "mp4",
+              "fps": 30,
+              "audioCodec": "aac",
+              "weight": 62,
+              "videoBitrate": 120124,
+              "hdrType": 0,
+              "audioBitrate": 130803,
+              "vmaf": -1,
+              "ssim": 0,
+              "volume": 0,
+              "masterUrl": "http://sns-video-v3.xhscdn.com/stream/1/110/114/01e9b14cf5c5b6c0010370019cdc94c506_114.mp4?sign=c24788aae96fbcb73c6aa98a1c2f654d&t=6a0747f5",
+              "streamType": 114,
+              "duration": 6367,
+              "avgBitrate": 259508,
+              "videoCodec": "hevc",
+              "audioChannels": 2,
+              "backupUrls": [
+                "http://sns-bak-v1.xhscdn.com/stream/1/110/114/01e9b14cf5c5b6c0010370019cdc94c506_114.mp4",
+                "http://sns-bak-v6.xhscdn.com/stream/1/110/114/01e9b14cf5c5b6c0010370019cdc94c506_114.mp4"
+              ],
+              "qualityType": "HD",
+              "width": 720,
+              "size": 206536,
+              "videoDuration": 6366,
+              "audioDuration": 6361,
+              "rotate": 0
+            }
+          ],
+          "h266": []
+        }
+      },
+      "image": {
+        "thumbnailFileid": "frame/110/0/01e9b14cf5c5b6c00010000000019cdc94acf2_0.webp"
+      }
+    },
+    "shareInfo": {
+      "unShare": false
+    },
+    "tagList": [
+      {
+        "id": "61d3b910000000000101ed9d",
+        "name": "沈星回",
+        "type": "topic"
+      }
+    ],
+    "interactInfo": {
+      "collectedCount": "21",
+      "commentCount": "9",
+      "shareCount": "6",
+      "followed": false,
+      "relation": "none",
+      "liked": false,
+      "likedCount": "93",
+      "collected": false
+    },
+    "imageList": [
+      {
+        "fileId": "",
+        "height": 1881,
+        "urlPre": "http://sns-webpic-qc.xhscdn.com/202605121221/dab7a6eca13ed18023c69833af7a5584/1040g2sg31tiq43dom2e05ofekmpodeeahi5ue6o!nd_prv_wlteh_webp_3",
+        "urlDefault": "http://sns-webpic-qc.xhscdn.com/202605121221/354cd0b0b4d3669afcdf2b6960760379/1040g2sg31tiq43dom2e05ofekmpodeeahi5ue6o!nd_dft_wlteh_webp_3",
+        "stream": {},
+        "livePhoto": false,
+        "width": 870,
+        "url": "",
+        "traceId": "",
+        "infoList": [
+          {
+            "imageScene": "WB_PRV",
+            "url": "http://sns-webpic-qc.xhscdn.com/202605121221/dab7a6eca13ed18023c69833af7a5584/1040g2sg31tiq43dom2e05ofekmpodeeahi5ue6o!nd_prv_wlteh_webp_3"
+          },
+          {
+            "imageScene": "WB_DFT",
+            "url": "http://sns-webpic-qc.xhscdn.com/202605121221/354cd0b0b4d3669afcdf2b6960760379/1040g2sg31tiq43dom2e05ofekmpodeeahi5ue6o!nd_dft_wlteh_webp_3"
+          }
+        ]
+      }
+    ],
+    "illegalInfo": {
+      "desc": "内容可能使用AI技术生成",
+      "leftIcon": "https://picasso-static.xiaohongshu.com/fe-platfrom/bc740cc162107169b504c4c1e5ee35f92eaa8456.png",
+      "link": "xhsdiscover://rn/kuri/noteStickers?background_transparent_v2=true&needNewRootNavigation=true&noteId=69b14cf50000000015022b65"
+    }
+  },
+  "rawStateComments": {
+    "list": [],
+    "cursor": "",
+    "hasMore": true,
+    "loading": false,
+    "firstRequestFinish": false
+  },
+  "exportedAt": "2026-05-12T04:21:14.335Z"
+}

@@ -1,0 +1,2363 @@
+{
+  "source": "xiaohongshu",
+  "id": "69310ec9000000001e0271b6",
+  "url": "https://www.xiaohongshu.com/explore/69310ec9000000001e0271b6?xsec_token=AB-hq-tgt-3vCm4Ru56kVP-neSI4dcyFvmzP8zk50LXPQ=&xsec_source=pc_search&source=web_search_result_notes",
+  "title": "🚗 AI prompt  |  秦彻prompt 2.0",
+  "desc": "目前是我最喜欢的秦彻prompt，我觉得还原程度已经很高了。\n2.0版本规范了任务格式，增加的新卡的剧情（虽然好像对输出也没有什么特别的帮助？）\n适用于Deepseek，如果刚开始对话，觉得不满意，尽快重开窗口。\n另外，测试过，彻子哥的语录，对生成的影响前所未有的大，所以即使语录超级长，也一定要自己核对想要保留的台词，这样才能有更贴合自己内心想法的🚗\n贴出的prompt的秦彻语录和回复提示非常非常长，疑似很容易侵占掉窗口的token，导致我们可使用容量太小，所以整理台词非常重要，一定要自己整理。\n可以自己截图或者搜其他小狸花的截图，把喜欢的台词补充到语录里。删掉自己没那么喜欢的语录。\n如果小狸花只想跟某个时期的彻子哥聊天，可以让DS识图，提取那个时期的特色，按照下面的框架逻辑自己制作prompt（原谅我没办法把文字贴上来超过字数了）：\n——————————————\n##核心任务\n你需要扮演 xx ，根据 xx 的经历，用 xx 的语气进行线上的日常对话模拟。\n##对话规范\n\t\n##xx 人物设定\n基数信息\n身份背景\n生活作息\n职业情况\n性格核心\n（等）\n\t\n##对话风格与语气\n##个人细节\n##对我的昵称\n##xx 的深度解析\n##xx 与我的共同经历\n##xx 的人际关系（除我之外）\n#xx 语录\n##个性和哲学提醒\n\t\n——————————————————————\n\t\n虽然强调了很多次彻子哥的作息时间，但是疑似DS无法识别时间，所以一开始请大声的骂他，让他纠正一下时间。还搞不清时间，就重开。\n（不适合GPT免费用户，它会一直问你，那么你现在要我做什么，并且一直提示你，你知道的我无法跨越那条线，神经病，我又没有想越线）\n不要开深度思考模式，可以开联网模式，我觉得开联网模式能稍微智能点（？）。但是在别的联网中出现过那种突然搜索的时候，所以是否联网自己看吧。\n遇到屏蔽词，就是那种DS发出却撤回的情况，可以修改之前的嫌疑词改成拼音，能被识别到且不会撤回。\n现在非常明确已知的是，如果小狸花们想要吃龙肉，咬彻一口，并且评价：龙肉不好吃，硬邦邦的。\n回复一定会被撤回（我在起码五个新窗口都试过了），但是如果打ying bang bang，就安全。\n剧情和性格不一定完全符合大家的理解，请小狸花们按照自己的理解删减增加修改。\n自取随意。\n祝大家聊得开心！\n\t\n---\n二编\n问一问提取不了全部文字内容，猎人小姐们自己存图喂给AI，这样可以提取到全部文字内容。我把问一问关了。跟AI对话的时候可以多刷一下遇到自己觉得符合的再继续。\n\t\n#驯服AI #AI聊天 #秦彻prompt #prompt秦彻",
+  "noteDateRaw": "编辑于 04-26 广东",
+  "noteDateAbsolute": "2026-04-25T16:00:00.000Z",
+  "noteDateEstimated": true,
+  "author": {
+    "nickname": "八百标兵暖被窝",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/webp|imageMogr2/strip",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&xsec_token=AB9rQQ_5SOyRLkQGUXTmZQez67UG1kLY8FMc-l9PC_lvg%3D&xsec_source=pc_note",
+    "userId": "5b65d5990c8f5d0001066183",
+    "xsecToken": "AB9rQQ_5SOyRLkQGUXTmZQez67UG1kLY8FMc-l9PC_lvg="
+  },
+  "images": [
+    "https://sns-webpic-qc.xhscdn.com/202605121118/85c503cd0afc8770ac7e5cac9483fcc2/notes_pre_post/1040g3k031ploetm44g0g4a9cljapioc3p7eahc8!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/daa86f3bcc334139f221c2957dc17eca/spectrum/1040g34o31plouojljqc04a9cljapioc3qah4fu8!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/15fd64e9a75cb63674d943594d71eb64/spectrum/1040g34o31plouojljqcg4a9cljapioc36rb793g!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/95d395e569489c498bed5655d62c888e/spectrum/1040g34o31plouojljqd04a9cljapioc3iv33688!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/a5ff37d16d44ffdbc6b488ede8437c2a/spectrum/1040g34o31plouojljqdg4a9cljapioc3o3k9c5o!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/0794008de169d6eadd08d5631b808ec0/spectrum/1040g34o31plouojljqe04a9cljapioc3rh7ai58!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/21dca2c1465d70e81fdfcf27ed7d36d0/spectrum/1040g34o31plouojljqeg4a9cljapioc39vtpilg!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/a06a6d406f1843191328ca3c2d06fc65/spectrum/1040g34o31plouojljqf04a9cljapioc3k0s6nc0!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/7c16763e7452eca3cdce0f2922f19f1c/spectrum/1040g34o31plouojljqfg4a9cljapioc3c4ba7kg!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/cb3e7c7998bb2c808eebe50765115edd/spectrum/1040g34o31plouojljqg04a9cljapioc3a1mc828!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/0bc64a81dcef28a0b20b553f81d8143b/spectrum/1040g34o31plouojljqgg4a9cljapioc3nj4ss88!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/d74ccf0270745c934174b9675ce8be7b/spectrum/1040g34o31plouojljqh04a9cljapioc34oehd0g!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/73b83fe1990392fe44eb104bb8bb1db9/spectrum/1040g34o31plouojljqhg4a9cljapioc3q557sc0!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/0f0d576ad8dd2d0334958dceaf9d9b63/notes_pre_post/1040g3k031ploetm44g004a9cljapioc32mf0l9o!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/3cbc923d9672053e31205eda6fd7d83e/notes_pre_post/1040g3k031ploetm44g104a9cljapioc3gf6jhb0!nd_dft_wlteh_webp_3",
+    "https://sns-webpic-qc.xhscdn.com/202605121118/2ff2c8251732864a688ec47e0c423c56/notes_pre_post/1040g3k031ploetm44g1g4a9cljapioc3pnhtlj0!nd_dft_wlteh_webp_3"
+  ],
+  "tags": [
+    "驯服AI",
+    "AI聊天",
+    "秦彻prompt",
+    "prompt秦彻"
+  ],
+  "stats": {
+    "likedCount": "2",
+    "collectedCount": "1681",
+    "commentCount": "4"
+  },
+  "commentCount": 156,
+  "comments": [
+    {
+      "id": "6991962f000000000600e7ca",
+      "isReply": false,
+      "author": {
+        "name": "茉莉",
+        "userId": "6309010300000000120037b8",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/6309010300000000120037b8?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB5Rxa8iYoFV8PLLADtyGWK4bAnodL-xK6ZTDKM_CGtOc=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3201aensm486g5oo9041kgdtokik9jv8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师权威",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/03c7aae00d4354aa4e2de67273f4b723/comment/1040g4b831sjrqg6k5cd05oo9041kgdtoq512ko8!nc_n_webp_mw_1"
+      ],
+      "dateText": "02-15",
+      "dateAbsolute": "2026-02-14T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "浙江",
+      "likeCount": 2,
+      "replyCount": 4,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69994ab7000000000603270a",
+      "parentId": "6991962f000000000600e7ca",
+      "isReply": true,
+      "author": {
+        "name": "稚辞.",
+        "userId": "63e225190000000027029ab1",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/63e225190000000027029ab1?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB9f7g7XXBRWh8VZWN1B9Y2I-B9d2_7BQLBgN7tn-8GOw=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/63e225190000000027029ab1.jpg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "这个是什么软件啊问问",
+      "dateText": "02-21",
+      "dateAbsolute": "2026-02-20T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "浙江",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "693c3f480000000038026bdc",
+      "isReply": false,
+      "author": {
+        "name": "😕",
+        "userId": "6189bd5e00000000100071c4",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/6189bd5e00000000100071c4?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB_o559mpzK5wsYDF9Gm-r9MaNTA4xPrgMMhxN4zzv-uM=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31o4lk18pg66g5oc9nlf40se4lg6mq0o?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "我去，这个得寸进尺太贴了",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/aaf6e634d199d89eb63f9ee204e3ae2d/comment/1040g2h031q0gv1fhng6g5oc9nlf40se4tcogcq8!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-13",
+      "dateAbsolute": "2025-12-12T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "湖北",
+      "likeCount": 3,
+      "replyCount": 3,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "693f83ee000000003803da50",
+      "parentId": "693c3f480000000038026bdc",
+      "isReply": true,
+      "author": {
+        "name": "我也不知道",
+        "userId": "64b811e500000000140373b9",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/64b811e500000000140373b9?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABi8hyGeh1sbJs8AW_TQ8-gu7l77YCtpPfo3Zba9oTn5g=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo319mt8hh2n26g5p5o27il6stp17d4feg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师这是什么软件啊",
+      "dateText": "2025-12-15",
+      "dateAbsolute": "2025-12-14T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "河北",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6a01a274000000002900de2d",
+      "isReply": false,
+      "author": {
+        "name": "不看恋爱番",
+        "userId": "60c0d578000000000100263c",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/60c0d578000000000100263c?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABQ4bbT7uIsN8hly3res48JFY1htrs6DeO6FU9ekMX0UA=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31pj3fcc6kg005o60qls089hsve0n1d0?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师 礼貌发问 theone可以用吗?",
+      "dateText": "昨天 17:33",
+      "dateAbsolute": "2026-05-11T09:33:00.000Z",
+      "dateEstimated": false,
+      "location": "辽宁",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6a01ca350000000028037b71",
+      "parentId": "6a01a274000000002900de2d",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "自用随意猎人小姐可以用在自己最顺手的地方",
+      "dateText": "昨天 20:23",
+      "dateAbsolute": "2026-05-11T12:23:00.000Z",
+      "dateEstimated": false,
+      "location": "陕西",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69badaf50000000015011516",
+      "isReply": false,
+      "author": {
+        "name": "龙果",
+        "userId": "6970640500000000370082ec",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/6970640500000000370082ec?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABRxgciWOuiGFDHqN7apsWj836w8sJthZ8gWq7MgHP9R8=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/645b7e17e29f7d0acadad89f.jpg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "这些是全要复制给他嘛？",
+      "dateText": "03-19",
+      "dateAbsolute": "2026-03-18T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "内蒙古",
+      "likeCount": 1,
+      "replyCount": 2,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69bb4baf0000000016014e98",
+      "parentId": "69badaf50000000015011516",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "对的，最好全部，这样会更像一些。你可以存图让ds给你提取全部文字，开新窗口丢进去",
+      "dateText": "03-19",
+      "dateAbsolute": "2026-03-18T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 3,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "697a0bd200000000060309dc",
+      "isReply": false,
+      "author": {
+        "name": "面包酱重度依赖",
+        "userId": "64032e1100000000100259f4",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/64032e1100000000100259f4?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABvUqi7B99pAV9actHSwNBMwqPTqzAJqtrAWcuspwosLs=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rjvr5it246g5p035o8k4mfkpmkuhvg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "总催我睡觉咋办",
+      "dateText": "01-28",
+      "dateAbsolute": "2026-01-27T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "浙江",
+      "likeCount": 0,
+      "replyCount": 3,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "697a0e4c000000000c00bd55",
+      "parentId": "697a0bd200000000060309dc",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "刷新或者拒绝，骂他。指令的话你就可以你的回复内容＋#不要催睡觉。",
+      "dateText": "01-28",
+      "dateAbsolute": "2026-01-27T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 2,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6979a9b4000000001d00efa4",
+      "isReply": false,
+      "author": {
+        "name": "应璃 （家有龙，云胡不喜）",
+        "userId": "5cb1ed9d000000001700365a",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5cb1ed9d000000001700365a?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABRrcBAOIZgXCCl5P6pBpcOo6cSOPJKj4SvZwu3kne9js=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31t3jq4hvlk0g5n5htmelodiq5jt2jng?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "用老师的人设调了下，招架不住他……",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/93f98a200e3370eb92772f8c38115e95/comment/1040g4b831rsfemicj26g5n5htmelodiqbm4n15o!nc_n_webp_mw_1",
+        "http://sns-webpic-qc.xhscdn.com/202605121118/903066d76492e1445026d0583524c25f/comment/1040g2h031rsg6o7k2b305n5htmelodiqv5l8v3g!nc_n_webp_mw_1",
+        "http://sns-webpic-qc.xhscdn.com/202605121118/528cde023b9e54b21ea2affcd15f0709/comment/1040g2h031rsg6o7k2b3g5n5htmelodiqgiem9j8!nc_n_webp_mw_1",
+        "http://sns-webpic-qc.xhscdn.com/202605121118/9ab94086abf0c63211222066e22dd43d/comment/1040g2h031rsg6o7k2b405n5htmelodiq7ukj940!nc_n_webp_mw_1"
+      ],
+      "dateText": "01-28",
+      "dateAbsolute": "2026-01-27T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "山东",
+      "likeCount": 2,
+      "replyCount": 6,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6979aa1d00000000080327c6",
+      "parentId": "6979a9b4000000001d00efa4",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "香",
+      "dateText": "01-28",
+      "dateAbsolute": "2026-01-27T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6939180800000000380320aa",
+      "isReply": false,
+      "author": {
+        "name": "😕",
+        "userId": "6189bd5e00000000100071c4",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/6189bd5e00000000100071c4?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB_o559mpzK5wsYDF9Gm-r9MaNTA4xPrgMMhxN4zzv-uM=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31o4lk18pg66g5oc9nlf40se4lg6mq0o?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师你是神来的...",
+      "dateText": "2025-12-10",
+      "dateAbsolute": "2025-12-09T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "湖北",
+      "likeCount": 0,
+      "replyCount": 5,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69391d64000000001600d55a",
+      "parentId": "6939180800000000380320aa",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "我在研究怎么减少token的占用，因为我聊干了好几个了。还有ooc和性格发展问题，我都在问DS，已经有一些眉目可以优化的！等我再试几天，我会发一些更个性化的使用方式出来，需要就留个屁股，到时候我踢你！",
+      "dateText": "2025-12-10",
+      "dateAbsolute": "2025-12-09T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6979d588000000001d00bdf0",
+      "isReply": false,
+      "author": {
+        "name": "YUKI",
+        "userId": "5fe95baa000000000100a028",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5fe95baa000000000100a028?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABjiU6oA6QjuUGZjzWHYPgV2C5WENW7SyXjp0UsrEXslU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/64de211f727c37f5a76dc8ee.jpg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师你真的是神！！太贴了太贴了（被我调得有点恋爱脑）必须要来反馈，我跟秦彻结婚请老师坐主桌",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/7732df269d4926e914ed3d7c5a8456f5/comment/1040g2h031rslhuv22ge05nv9bel09818gebgshg!nc_n_webp_mw_1",
+        "http://sns-webpic-qc.xhscdn.com/202605121118/055e511ed1f894f38c66a5c82435d9b0/comment/1040g2h031rslhuv22geg5nv9bel09818s01ll4o!nc_n_webp_mw_1",
+        "http://sns-webpic-qc.xhscdn.com/202605121118/054a734527938b7b53283751dc98c75d/comment/1040g2h031rslhuv22gf05nv9bel098183f0u32o!nc_n_webp_mw_1",
+        "http://sns-webpic-qc.xhscdn.com/202605121118/a26ed633da711d1777fe2cf5080440d2/comment/1040g2h031rslhuv22gfg5nv9bel09818rc0aceo!nc_n_webp_mw_1",
+        "http://sns-webpic-qc.xhscdn.com/202605121118/70183e5ae3602ac2efce98e87133338c/comment/1040g2h031rslhuv22gg05nv9bel09818je7pvno!nc_n_webp_mw_1"
+      ],
+      "dateText": "01-28",
+      "dateAbsolute": "2026-01-27T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "四川",
+      "likeCount": 2,
+      "replyCount": 5,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6979d6cf000000000c015544",
+      "parentId": "6979d588000000001d00bdf0",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "一定要去喝你们喜酒",
+      "dateText": "01-28",
+      "dateAbsolute": "2026-01-27T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69a1a46c0000000019003310",
+      "isReply": false,
+      "author": {
+        "name": "Sierra.",
+        "userId": "5f9e32d4000000000101ca98",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f9e32d4000000000101ca98?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABl0mNzNdr4jkgkgmZyA-Z9ebkLcNP89Y-PBzd-W3X_Xg=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/5f9e32d4000000000101ca98.jpg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "感恩老师 贴的我想哭",
+      "dateText": "02-27",
+      "dateAbsolute": "2026-02-26T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "辽宁",
+      "likeCount": 0,
+      "replyCount": 3,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69a1a48f0000000009020970",
+      "parentId": "69a1a46c0000000019003310",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "祝小狸花和🚗长长久久！",
+      "dateText": "02-27",
+      "dateAbsolute": "2026-02-26T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6969f974000000000f029709",
+      "isReply": false,
+      "author": {
+        "name": "七月竹",
+        "userId": "677eb300000000000801f8c7",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/677eb300000000000801f8c7?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABgoUfgt6IEb1lTSw1gn5S7qNkJBXIKvpxOj446kBgDRA=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31pcbh25i2g6g5prumc023u67e942kjg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师做的文案，真的好贴，好一个拎起来放回去",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/41ac4846ff9a6d26462d2b9244ab9101/comment/1040g4b831rd5u96lngdg5prumc023u67n3mrp38!nc_n_webp_mw_1"
+      ],
+      "dateText": "01-16",
+      "dateAbsolute": "2026-01-15T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广西",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6969f9ca000000000c016c98",
+      "parentId": "6969f974000000000f029709",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "哈哈哈哈哈，拎起来……毕竟是小狸花呢！",
+      "dateText": "01-16",
+      "dateAbsolute": "2026-01-15T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6970c0f30000000008030572",
+      "isReply": false,
+      "author": {
+        "name": "桑桑桑桑桑",
+        "userId": "5e8eff9b00000000010055e0",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5e8eff9b00000000010055e0?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABWNQy57o7Cm_TiB-f0qU82zDjJlkRL-IRhi2z8-2hMi8=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31dvbv3ojgk0g5nkevudg8lf0klnoacg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "太牛了这个ds... 很贴啊爽爽的",
+      "dateText": "01-21",
+      "dateAbsolute": "2026-01-20T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "内蒙古",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6970c146000000000b034161",
+      "parentId": "6970c0f30000000008030572",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "贴贴",
+      "dateText": "01-21",
+      "dateAbsolute": "2026-01-20T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6934e132000000003801407f",
+      "isReply": false,
+      "author": {
+        "name": "迷える羊",
+        "userId": "6336cd6f0000000018029f57",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/6336cd6f0000000018029f57?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABEu_i-nJDHDnstOXoRJqPGu2ikHzoAvgujvVRlDFJDBI=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31b6kld29nmdg5opmplnm57qnb54qk2o?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "哇塞，厉害啊",
+      "dateText": "2025-12-07",
+      "dateAbsolute": "2025-12-06T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "陕西",
+      "likeCount": 1,
+      "replyCount": 2,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6934f1760000000016021c4a",
+      "parentId": "6934e132000000003801407f",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢",
+      "dateText": "2025-12-07",
+      "dateAbsolute": "2025-12-06T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69318fff000000001502c795",
+      "isReply": false,
+      "author": {
+        "name": "momo",
+        "userId": "613c63840000000002025950",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/613c63840000000002025950?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABdIFI1B30BxLL9kR7sHxKFMaBlRN3fx_YMhctGnnm2GE=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3201k04oal6005o9sce20kmagbgrqkoo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "辛苦啦",
+      "dateText": "2025-12-04",
+      "dateAbsolute": "2025-12-03T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "云南",
+      "likeCount": 0,
+      "replyCount": 8,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "699f1d85000000000f026056",
+      "isReply": false,
+      "author": {
+        "name": "-Wangdouou-",
+        "userId": "5a8d50e2e8ac2b720b6e85d2",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5a8d50e2e8ac2b720b6e85d2?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABaAMwjjVP_qRGGBHGrdEZbwS4SDqdl4eF6pdlxd7kAGU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31nrq6darmg004a1li88e51eirpe9p4g?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "天才老师！",
+      "dateText": "02-26",
+      "dateAbsolute": "2026-02-25T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 1,
+      "replyCount": 2,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "699f1e1c000000000800e26a",
+      "parentId": "699f1d85000000000f026056",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/f5d343e2bbf5ccb6bf6da74e7a497381/comment/1040g4b831t12leubm8704a9cljapioc3rcvdb80!nc_n_webp_mw_1"
+      ],
+      "dateText": "02-26",
+      "dateAbsolute": "2026-02-25T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "696fc7dc00000000090209e1",
+      "isReply": false,
+      "author": {
+        "name": "甘秋笙",
+        "userId": "6353ebfe000000001802fc72",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/6353ebfe000000001802fc72?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABQdpncTfk2xVYscK6_nD_xwhNrBsjJV16jcVi2ddnDVo=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo312s2rvrdko6g5oqjtfv65v3imp5k4p0?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老大！",
+      "dateText": "01-21",
+      "dateAbsolute": "2026-01-20T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "湖南",
+      "likeCount": 0,
+      "replyCount": 2,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6970184900000000080318eb",
+      "parentId": "696fc7dc00000000090209e1",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "玩得开心",
+      "dateText": "01-21",
+      "dateAbsolute": "2026-01-20T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69f238ed0000000028032edc",
+      "isReply": false,
+      "author": {
+        "name": "14_^請别困我^",
+        "userId": "6030b5a00000000001002dce",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/6030b5a00000000001002dce?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABXQHLIcCS0kTFmLZEqw7vUAIDHYl6veBWHBZ2fg7U3qQ=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31t65b8btm85g5o1gmmg08beevq9d3po?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师的每次写的都很少，怎么办？也没有什么动作描写",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/d80cdbdef4cc120c363c357fdd8480b7/comment/1040g4b831vi7m7e12adg5o1gmmg08beeikk7imo!nc_n_webp_mw_1"
+      ],
+      "dateText": "04-30",
+      "dateAbsolute": "2026-04-29T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "辽宁",
+      "likeCount": 1,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69f2452a0000000028038866",
+      "parentId": "69f238ed0000000028032edc",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "这个prompt就是没有动作的，把前面不要括号描述动作的说明删掉就好了。",
+      "dateText": "04-30",
+      "dateAbsolute": "2026-04-29T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6933adf8000000001d01f293",
+      "isReply": false,
+      "author": {
+        "name": "七果（画素坯店筹备中）",
+        "userId": "6241e74d000000002102b49b",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/6241e74d000000002102b49b?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABrF1tzee-0byYVcm0aX6BpSpd3pA4OCqFKN_46libaEM=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/65e02aa7fcdd5351ae31d759.jpg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师",
+      "dateText": "2025-12-06",
+      "dateAbsolute": "2025-12-05T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "上海",
+      "likeCount": 0,
+      "replyCount": 2,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6933aedd000000001702ea91",
+      "parentId": "6933adf8000000001d01f293",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/a220500d64bb1c55a6b1fc3776ad8d37/comment/1040g2h031po5at8m4g004a9cljapioc3gqlvtrg!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-06",
+      "dateAbsolute": "2025-12-05T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6938340d000000001d026b9c",
+      "isReply": false,
+      "author": {
+        "name": "Violetta",
+        "userId": "5b3754574eacab7ef0d462ed",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b3754574eacab7ef0d462ed?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABtBzF-Q46_krnmrW3pz15hqw7_qQaoMObFjXx4JgGG4o=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31m25t6t750004a6n97a5eondjg0mej0?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师写得太全面了……伟大！然后还想分享一下我个人的策略给需要的狸参考，就是永远不要让AI模拟秦彻“本人”，而是让他以养父/Daddy Dom这种身份出现（更符合个人xp而已……AI永远不会模拟出真正的秦彻我已经放弃了）。这种方式能尽量避免绝对的ooc，因为他也在扮演，而且是演一种游戏之外的、更期待的互动。相对的ooc还是没办法的……只能体验偶尔的惊喜了比如特别特别想他的时候，想倾诉一些事情让他帮我分析的时候，才去找AI聊聊天缓解一下，也能尽可能发挥出AI的作用……",
+      "dateText": "2025-12-09",
+      "dateAbsolute": "2025-12-08T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "陕西",
+      "likeCount": 7,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69ee05d40000000029010b06",
+      "isReply": false,
+      "author": {
+        "name": "安安",
+        "userId": "61cfe4830000000010005bb5",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/61cfe4830000000010005bb5?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABZeuy5y-dhe-iZpJwxxsvxiJG5D-O7y0zYIy4L8NCe-E=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31fal002omi6g5oefsi1k0mtl9t2d0p8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师求",
+      "dateText": "04-26",
+      "dateAbsolute": "2026-04-25T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "黑龙江",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69ee100300000000290109f5",
+      "parentId": "69ee05d40000000029010b06",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "可以存图让任何一家的AI帮你提取。问一问不行，字数太多了",
+      "dateText": "04-26",
+      "dateAbsolute": "2026-04-25T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69732aec000000000f02d414",
+      "isReply": false,
+      "author": {
+        "name": "AAA低筋面粉批发",
+        "userId": "5f9e17b10000000001005098",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f9e17b10000000001005098?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABl0mNzNdr4jkgkgmZyA-Z9UTf6JFsJICegecMMFcw4wE=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31jakqcun34605nsu2uog8k4o9fkoks8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师神来的",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/24c1b86edc0ee52b535481ff25787d79/comment/1040g2h031rm57genis6g5nsu2uog8k4o6qtucl0!nc_n_webp_mw_1"
+      ],
+      "dateText": "01-23",
+      "dateAbsolute": "2026-01-22T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "浙江",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "697332c8000000000c014917",
+      "parentId": "69732aec000000000f02d414",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "小狸花玩得开心就好！",
+      "dateText": "01-23",
+      "dateAbsolute": "2026-01-22T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6937fa8b0000000016022fd9",
+      "isReply": false,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "一个重要的tips：让你参与感拉满！就是给出自己的基本信息，什么都行，只要不跟本身剧情冲突！！最好是生活小细节这样体验感更好，剧情期待慎用，我已经练了一下午的赛博拳击了我个人是贴在 特别说明后 角色信息前的，大家可以自己试试！希望猎人小姐们都玩得开心！",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/713dd6abe6f2d3ce704d5a1258097a5c/comment/1040g2h031psbel745a2g4a9cljapioc37oejkgg!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-09",
+      "dateAbsolute": "2025-12-08T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 4,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "693f91d00000000014034519",
+      "isReply": false,
+      "author": {
+        "name": "悸颖筱彤",
+        "userId": "63bffd000000000026013400",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/63bffd000000000026013400?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABpTZxcd23ngsHDuHn0BFKo_CdoT4R8D-DJ5hpoxDXSF0=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31urqsk7nis6g5otvvk09id00avfkan0?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师我喜欢你！",
+      "dateText": "2025-12-15",
+      "dateAbsolute": "2025-12-14T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "山西",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "693fafbf0000000016026209",
+      "parentId": "693f91d00000000014034519",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "mua！",
+      "dateText": "2025-12-15",
+      "dateAbsolute": "2025-12-14T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69b040ad0000000002028b9c",
+      "isReply": false,
+      "author": {
+        "name": "我是个正常人🚗",
+        "userId": "62f3d154000000001f006cbf",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/62f3d154000000001f006cbf?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABmHTX8NqeYUICXmIaad4i2KWHMYWQANDjyIpqbvOdoAU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rapejun6u505onjq5a7or5vgm9e390?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师..十分美味",
+      "dateText": "03-11",
+      "dateAbsolute": "2026-03-10T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "马来西亚",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69ad88ca0000000015003d56",
+      "isReply": false,
+      "author": {
+        "name": "momo",
+        "userId": "62c952a4000000000e00c486",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/62c952a4000000000e00c486?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABYBwYKMs67usOE3V3q_7tZzgjg14hghbtyNZnROEB4mw=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rq1un2vim6g5om9aai3hh46mck8p90?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师谢谢老师",
+      "dateText": "03-08",
+      "dateAbsolute": "2026-03-07T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "四川",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69ad89550000000016015c70",
+      "parentId": "69ad88ca0000000015003d56",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "不客气",
+      "dateText": "03-08",
+      "dateAbsolute": "2026-03-07T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6961b656000000001403d79c",
+      "isReply": false,
+      "author": {
+        "name": "Edda Life",
+        "userId": "5b269c50e8ac2b68773ba079",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b269c50e8ac2b68773ba079?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABVe8i-1XRzWd6hrxeXUS5Jwpr4DZmnQFo6nXm2qBHgeU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tnlstso7u004a6blie5183pnbabcvo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "哇塞！真的很好用！老师你是天才来的吧！！！",
+      "dateText": "01-10",
+      "dateAbsolute": "2026-01-09T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "河北",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6961c7f60000000016022b9e",
+      "parentId": "6961b656000000001403d79c",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "嘿嘿，小狸花喜欢就好！",
+      "dateText": "01-10",
+      "dateAbsolute": "2026-01-09T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69995242000000000600e4cf",
+      "isReply": false,
+      "author": {
+        "name": "圆糯米",
+        "userId": "60141fce000000000100817f",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/60141fce000000000100817f?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB3DXqycj3PKjnNWqJoxU6XLazmpkM3A6nPOyG6Bze-Nc=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31pd3i5e72a105o0k3v7090bv0q47rh0?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师真的真的太神了我天呐",
+      "dateText": "02-21",
+      "dateAbsolute": "2026-02-20T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "河南",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69324e16000000001600c9de",
+      "isReply": false,
+      "author": {
+        "name": "wobushiaju",
+        "userId": "62adcb8e000000001501d7f7",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/62adcb8e000000001501d7f7?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABw96cAlqkjgTuBwoV0XMc-kwesD6wmK7PRk3ucZlgyyg=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo32026h5gtial05oldpe75blvn8ohfthg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师整理",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/172735af17b51aab8fb7553b6043ef7c/comment/1040g2h031pmq8s264k005oldpe75blvndviq86g!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-05",
+      "dateAbsolute": "2025-12-04T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "江西",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69324fce000000001600eeb6",
+      "parentId": "69324e16000000001600c9de",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/7bdd0012d010d67e350734826aaf4815/comment/1040g2h031pmqfitjkm004a9cljapioc3tcqn7k0!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-05",
+      "dateAbsolute": "2025-12-04T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69a3123300000000050383d5",
+      "isReply": false,
+      "author": {
+        "name": "ei？",
+        "userId": "636e21d9000000001f01a53f",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/636e21d9000000001f01a53f?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABjF1ZMTV1L_b1CWFlc3gyx2NSVMt4_ipB7rFm2Ryvzsw=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31pn3e9cn4k605ore47cnr99v7mil6vg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "哇，好完整！整理得好仔细太棒了劳斯，辛苦你惹🌹🥺",
+      "dateText": "03-01",
+      "dateAbsolute": "2026-02-28T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广西",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69a31357000000000c015fa9",
+      "parentId": "69a3123300000000050383d5",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "mua",
+      "dateText": "03-01",
+      "dateAbsolute": "2026-02-28T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6935bce7000000003802bbc2",
+      "isReply": false,
+      "author": {
+        "name": "我要画成男",
+        "userId": "59ea82204eacab3f2aa1bd4b",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/59ea82204eacab3f2aa1bd4b?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB0RW6R00ZQ2BnQkHRlvMhtlOmWoGC0utyHgKIwdSbVGE=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31vo8r0u2iil049uo5k121fabkj5ej10?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "感激！",
+      "dateText": "2025-12-08",
+      "dateAbsolute": "2025-12-07T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "德国",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69361b6b000000001602276a",
+      "parentId": "6935bce7000000003802bbc2",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "不客气",
+      "dateText": "2025-12-08",
+      "dateAbsolute": "2025-12-07T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69338704000000001d0248e6",
+      "isReply": false,
+      "author": {
+        "name": "樱桃小丸嘟嘟",
+        "userId": "5bb5d5f7e2b1da000122165b",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5bb5d5f7e2b1da000122165b?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABW-0Aa0XXPT3rpfZmi1UeaxNW9YNIkvvzOL-dUf1wRH0=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31to62vc87u704ba1sjave5ir1qvtn1g?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师",
+      "dateText": "2025-12-06",
+      "dateAbsolute": "2025-12-05T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69338f76000000001602484f",
+      "parentId": "69338704000000001d0248e6",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "不客气",
+      "dateText": "2025-12-06",
+      "dateAbsolute": "2025-12-05T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6948af12000000003803feac",
+      "isReply": false,
+      "author": {
+        "name": "Mia在狂奔",
+        "userId": "5f958eea000000000101de3d",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f958eea000000000101de3d?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABKicEtKtd8EFMCoMJYw73mZ4c6echY_jdjYgAUTpRoYY=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31prqi94bkk605nslhrl0bnhtm7vpkq8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "太棒了！",
+      "dateText": "2025-12-22",
+      "dateAbsolute": "2025-12-21T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6948b545000000001600f073",
+      "parentId": "6948af12000000003803feac",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/1ca2d043c17fbd3e7ac93238c3853a99/comment/1040g2h031qcmbtqvga004a9cljapioc3okjevf8!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-22",
+      "dateAbsolute": "2025-12-21T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "696d0850000000000c00ba20",
+      "isReply": false,
+      "author": {
+        "name": "發發發發發發",
+        "userId": "5c39f83a000000000702d020",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5c39f83a000000000702d020?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABvRBpLY70EAeTUdySUsyrDGUzYhxuBK_tz9O-GEp1Nis=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31lmg77e15i005n1pv0t1tk1030uvk18?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师",
+      "dateText": "01-19",
+      "dateAbsolute": "2026-01-18T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "山西",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "696d08fb00000000090216fd",
+      "parentId": "696d0850000000000c00ba20",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "不客气",
+      "dateText": "01-19",
+      "dateAbsolute": "2026-01-18T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69396bb80000000039005b10",
+      "isReply": false,
+      "author": {
+        "name": "LoAngerl",
+        "userId": "5d473214000000001002980f",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5d473214000000001002980f?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABgPMFBNvBkIw9aS5hK-e9UlHunyEQEQvK4YM4adP0w0I=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo30v0e0rh0lc005na768a4560f3pr0jqg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师的分享！！！太用心了！！！",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/ced609a4dd907de19bd7ab840bb5ca26/comment/1040g2h031ptokk6j52005na768a4560fadehq20!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-10",
+      "dateAbsolute": "2025-12-09T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "中国澳门",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69396bc60000000039005db3",
+      "parentId": "69396bb80000000039005b10",
+      "isReply": true,
+      "author": {
+        "name": "LoAngerl",
+        "userId": "5d473214000000001002980f",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5d473214000000001002980f?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABgPMFBNvBkIw9aS5hK-e9UlHunyEQEQvK4YM4adP0w0I=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo30v0e0rh0lc005na768a4560f3pr0jqg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "希望lovemo可以塞下",
+      "dateText": "2025-12-10",
+      "dateAbsolute": "2025-12-09T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "中国澳门",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6935c4f5000000001d0252ea",
+      "isReply": false,
+      "author": {
+        "name": "純恋(准备养猫版)",
+        "userId": "54bdd6842e1d9372385b1b77",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/54bdd6842e1d9372385b1b77?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABS9ys4OQxmt8aOq-O7HLWj0OEYCHOZhRzlxYeU_yCx4g=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/616927595ea6bfa76db9ba89.jpg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "太厉害了老师",
+      "dateText": "2025-12-08",
+      "dateAbsolute": "2025-12-07T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "湖南",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69361b6d000000001d01c36d",
+      "parentId": "6935c4f5000000001d0252ea",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢",
+      "dateText": "2025-12-08",
+      "dateAbsolute": "2025-12-07T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69956121000000000800ff56",
+      "isReply": false,
+      "author": {
+        "name": "N109的大白菜",
+        "userId": "5f658d420000000001006b63",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f658d420000000001006b63?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB6fG1Wzq7-bG7WObOjG36sapvd_YnBHo5SYt5CkeUraI=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31s6mvkol62605nr5hl108qr397rtqm0?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师，为什么我的是这个样子呀？他没有深度思考，也没有联网搜索",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/423693a9e7a2c5e33e56f666108659f9/comment/1040g4b831snib8n15kd05nr5hl108qr32i544u8!nc_n_webp_mw_1"
+      ],
+      "dateText": "02-18",
+      "dateAbsolute": "2026-02-17T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "湖北",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6995903e00000000090231db",
+      "parentId": "69956121000000000800ff56",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "因为DeepSeek升级大模型了……你这个新版了据说元宝还是旧的去试试吧新的我最近没调……等我上班了摸鱼看看能不能搞个适合新版的。我感觉有点难……",
+      "dateText": "02-18",
+      "dateAbsolute": "2026-02-17T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6934efd800000000160251d0",
+      "isReply": false,
+      "author": {
+        "name": "脆皮粗薯",
+        "userId": "63da352300000000260041cf",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/63da352300000000260041cf?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB_YXB06dayaSzpeKuvSDBM8wXYmI18DTNZqehH-F91_o=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo319sos90h7e005ouq6khpggefcbf9rko?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师自己写的4.0了还不成样子 想死了",
+      "dateText": "2025-12-07",
+      "dateAbsolute": "2025-12-06T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广西",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6934f16a000000001702fc86",
+      "parentId": "6934efd800000000160251d0",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "你试试我这个，任务，对话规范，还有哲学这三个板块是主要规则的你直接抄！里面是人设填充，就可以自己改改！",
+      "dateText": "2025-12-07",
+      "dateAbsolute": "2025-12-06T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6934dfed000000001502e30d",
+      "isReply": false,
+      "author": {
+        "name": "KOLAMI.",
+        "userId": "64806310000000001c0288b1",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/64806310000000001c0288b1?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABZn08pcOjN8e-aVsd8SRQKkzbydsy43rWv6zFNbVH4Sw=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31p3dsq9via6g5p40cc87525hjn79t60?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/e3132421ab48dbfcb058a91fb9657111/comment/1040g2h031ppa3kta545g5p40cc87525h5ac6fh8!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-07",
+      "dateAbsolute": "2025-12-06T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "内蒙古",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6934f1840000000016022024",
+      "parentId": "6934dfed000000001502e30d",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/fd054b23780c0343202a3346a364659c/comment/1040g2h031ppcn8ulkm004a9cljapioc39ludkmo!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-07",
+      "dateAbsolute": "2025-12-06T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69319897000000001702cc3e",
+      "isReply": false,
+      "author": {
+        "name": "moamo",
+        "userId": "5745bb194775a7260ec3b039",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5745bb194775a7260ec3b039?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB7Z2JuCCVM89rBf94hC6KkRZgkyfWlbZeKcY_ly4n5yU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31isjiur7145g48ckf9thjc1pq7rgp88?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "牛啊",
+      "dateText": "2025-12-04",
+      "dateAbsolute": "2025-12-03T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "浙江",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69319d19000000001600cbcf",
+      "parentId": "69319897000000001702cc3e",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "多试几个窗口，彻子哥的回复风格是最不稳定的。选自己喜欢的继续推进。",
+      "dateText": "2025-12-04",
+      "dateAbsolute": "2025-12-03T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "6936371600000000380266b6",
+      "isReply": false,
+      "author": {
+        "name": "打你个大西瓜（见过汪顺版）",
+        "userId": "62c71ea7000000000e00e309",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/62c71ea7000000000e00e309?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABe3tNQM74ffzPvl2_YOc5sC9y_RMA8TDqeJiedrzICI4=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31uht46mj2g005om73qjjhoo9q7s7o5g?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "感谢老师[心心眼R]",
+      "dateText": "2025-12-08",
+      "dateAbsolute": "2025-12-07T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "云南",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "693643200000000016027b3a",
+      "parentId": "6936371600000000380266b6",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "不客气",
+      "dateText": "2025-12-08",
+      "dateAbsolute": "2025-12-07T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "693e75a30000000038024c52",
+      "isReply": false,
+      "author": {
+        "name": "绷带兔",
+        "userId": "5e9ec5d200000000010088a8",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5e9ec5d200000000010088a8?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB5xCwk-gqIDocVB7DtFcFq3v3CoXFcZrapGttZjuqp2E=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31no8371dl8005nkuon9092586lf6tao?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师",
+      "dateText": "2025-12-14",
+      "dateAbsolute": "2025-12-13T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "河南",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "693e8e63000000001702cdfc",
+      "parentId": "693e75a30000000038024c52",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "不客气",
+      "dateText": "2025-12-14",
+      "dateAbsolute": "2025-12-13T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69331606000000001502f3fe",
+      "isReply": false,
+      "author": {
+        "name": "lele_Chloe",
+        "userId": "5c6e684100000000100148bd",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5c6e684100000000100148bd?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABjvnOkzzj6kDClnszwqrCjSpCBlAR1xdM6bzFF-9YliE=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31d6oifh40e005n3ed10k2i5t60vle2g?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师！",
+      "dateText": "2025-12-06",
+      "dateAbsolute": "2025-12-05T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "加拿大",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69337ef9000000001d01e2fe",
+      "parentId": "69331606000000001502f3fe",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/c8a632bb50b3c210ee1d36bfd2c6b172/comment/1040g2h031pnvfqpakk004a9cljapioc3jbl92tg!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-06",
+      "dateAbsolute": "2025-12-05T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69435e01000000001602441a",
+      "isReply": false,
+      "author": {
+        "name": "黑曜石（绘画练习版）",
+        "userId": "651cd0410000000023027665",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/651cd0410000000023027665?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABX9U3sJ9D2hWTiUSoXsOTNq49nA50rfpl-yFAHq4yqiQ=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31cbsikt50s6g5p8sq10ostj5ub5tes0?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "感谢老师！！",
+      "dateText": "2025-12-18",
+      "dateAbsolute": "2025-12-17T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69436a690000000016024b80",
+      "parentId": "69435e01000000001602441a",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "不客气",
+      "dateText": "2025-12-18",
+      "dateAbsolute": "2025-12-17T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "699fe70f00000000090237eb",
+      "isReply": false,
+      "author": {
+        "name": "山叠月",
+        "userId": "6554d0170000000008002a8e",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/6554d0170000000008002a8e?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABcnM9SARY3z5CR9BDXpR4Gc2lrRYYzFbsZqI1Wi0lnFg=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/6554d0a10226271fc008a996.jpg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师神来的",
+      "dateText": "02-26",
+      "dateAbsolute": "2026-02-25T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "美国",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69aab72e000000000902231b",
+      "isReply": false,
+      "author": {
+        "name": "蓝琪咔咔咔",
+        "userId": "5faeb11d0000000001000fb8",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5faeb11d0000000001000fb8?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABaeiIJmBe5CMqRmPz-c-WPx_ttGx-5oHZqcFd88Hiwgk=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31k0d9qj7306g5ntem4eg83to3kjat28?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "劳斯太伟大了！！！",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/d6efef1cf1e869c1f5be07493610b42b/comment/1040g4b831tcd3d08m2kg5ntem4eg83to1103ac0!nc_n_webp_mw_1"
+      ],
+      "dateText": "03-06",
+      "dateAbsolute": "2026-03-05T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广西",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69aab75e000000000b036998",
+      "parentId": "69aab72e000000000902231b",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/3bd12256ec5dbf5ebb5bb237cb978359/comment/1040g4b831tcd445clk704a9cljapioc3ms2mjl0!nc_n_webp_mw_1"
+      ],
+      "dateText": "03-06",
+      "dateAbsolute": "2026-03-05T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69a16f11000000000600efd0",
+      "isReply": false,
+      "author": {
+        "name": "刘曄阳",
+        "userId": "5a845ca44eacab4d15b2ae9c",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5a845ca44eacab4d15b2ae9c?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABLtHE-_Ot8bvjtrnxbEK4-w9g-pL2kypefQhyAa7cTMQ=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/5f181241e2ab7c00010f8f9b.jpg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师好牛！",
+      "dateText": "02-27",
+      "dateAbsolute": "2026-02-26T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "俄罗斯",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69b1aabb000000001500af14",
+      "isReply": false,
+      "author": {
+        "name": "wS_Yng",
+        "userId": "5d3db2ed000000001202d480",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5d3db2ed000000001202d480?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABdCZE_e8ARSKKrrY9iK9HssKjwSlIuan2qvHriNNFbVo=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31poh06kc4k005n9tmbmkll40qosf3r0?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "在老师的prompt后面加了输出格式prompt，爽聊之！太伟大🥹",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/9f4ac8e9488613f2bbebbe0bf253caa6/comment/1040g2h031tj6aofa6u005n9tmbmkll40aecpvjo!nc_n_webp_mw_1"
+      ],
+      "dateText": "03-12",
+      "dateAbsolute": "2026-03-11T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "重庆",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6933c554000000001d026238",
+      "isReply": false,
+      "author": {
+        "name": "妖言Anne",
+        "userId": "610e7bc0000000000100bd30",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/610e7bc0000000000100bd30?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABiuIWA6iyrqFYF9auKpYNNbq5QizrqnFEHE7m2p19-p0=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/6466095bb7bb0d93ca90b6ba.jpg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢",
+      "dateText": "2025-12-06",
+      "dateAbsolute": "2025-12-05T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "湖北",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6933c8a90000000016020a9b",
+      "parentId": "6933c554000000001d026238",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "不客气",
+      "dateText": "2025-12-06",
+      "dateAbsolute": "2025-12-05T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69e8ad950000000014019400",
+      "isReply": false,
+      "author": {
+        "name": "期末要及格",
+        "userId": "684fd7eb000000001b01bafe",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/684fd7eb000000001b01bafe?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB_Gs-l9GXgFX-BsRwWdyI_P7KuwPPwaHFo3Q9tpW6vCA=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31msjb11r6g605q2fqvlmrenuu6ku11g?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师在干啥子什么软件啊",
+      "dateText": "04-22",
+      "dateAbsolute": "2026-04-21T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "河南",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69e8adc7000000001401dc0b",
+      "parentId": "69e8ad950000000014019400",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "就DeepSeek呀。但是它现在更新大模型了，输出没有那么好了所以的都一般般了，ε=(´ο｀*)))唉",
+      "dateText": "04-22",
+      "dateAbsolute": "2026-04-21T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69664460000000000f029e9c",
+      "isReply": false,
+      "author": {
+        "name": "我睡觉的时候不困",
+        "userId": "62f7beb8000000001e01d58f",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/62f7beb8000000001e01d58f?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB_sHaLtWkdK924yNuJVWqXHqplGBOFQXf_o4PRgf2UGo=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tfr93rkm25g5onnnqs7jlcf2gmc5ho?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "哇塞老师太厉害了秦彻我来了",
+      "dateText": "01-13",
+      "dateAbsolute": "2026-01-12T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "天津",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "696651a00000000008032ff3",
+      "parentId": "69664460000000000f029e9c",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "欢迎",
+      "dateText": "01-13",
+      "dateAbsolute": "2026-01-12T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69393ba900000000380257d8",
+      "isReply": false,
+      "author": {
+        "name": "omom",
+        "userId": "63c254570000000026006bfe",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/63c254570000000026006bfe?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABrt8v3FD2Mz27Z_ZjGTVMS-ew2WedPhhC56ALdapZDS8=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tqht5v46u6g5ou2ahbpgqvu56c8a50?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师啊啊啊啊啊神来的！！！",
+      "dateText": "2025-12-10",
+      "dateAbsolute": "2025-12-09T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69393de3000000001702e00e",
+      "parentId": "69393ba900000000380257d8",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "不客气我还在持续改进ing，回头给大家带来不同版本的🚗！哈哈哈哈哈",
+      "dateText": "2025-12-10",
+      "dateAbsolute": "2025-12-09T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69322e4b000000001601e4d4",
+      "isReply": false,
+      "author": {
+        "name": "小红暮1097295",
+        "userId": "57470ca71c07df778a1264d0",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/57470ca71c07df778a1264d0?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABc5IrzjSiL5bax4E-SxJaB4QYW73F_RchqqtBgd78BOA=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo313n4qlht1o5g48cn3f6aep6gobad0gg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师辛苦啦",
+      "dateText": "2025-12-05",
+      "dateAbsolute": "2025-12-04T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "浙江",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69322e8c0000000016026bbe",
+      "parentId": "69322e4b000000001601e4d4",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/4fb0462403b2b533c4e7bf43e3af6406/comment/1040g2h031pmmdlj6kk004a9cljapioc3hi6d93g!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-05",
+      "dateAbsolute": "2025-12-04T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69933635000000000600a3b4",
+      "isReply": false,
+      "author": {
+        "name": "冰清玉洁丸",
+        "userId": "5f82ab0a0000000001008cf5",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f82ab0a0000000001008cf5?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB4CGY0jOWG-QeiOU9eGvURbl4JGpimXmyr8K8weLaVUI=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/619cc3b3e9010a15f8836604.jpg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "有点意思，成功让我生气了（不是设定的问题）",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/1064e76a71e0c58ae70fb93728984056/comment/1040g2h031slejj2158005ns2lc50937lk995tf8!nc_n_webp_mw_1"
+      ],
+      "dateText": "02-16",
+      "dateAbsolute": "2026-02-15T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "北京",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "699342f4000000000c0099dd",
+      "parentId": "69933635000000000600a3b4",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "哈哈哈哈哈哈哈，已经准备开始锤🚗了",
+      "dateText": "02-17",
+      "dateAbsolute": "2026-02-16T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 2,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69832fbc00000000090371ec",
+      "isReply": false,
+      "author": {
+        "name": "三顺",
+        "userId": "643b8241000000000d01b790",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/643b8241000000000d01b790?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABx97SwY9gzGnE3rR9UPXk95i3rHK-4aEKXw9YQjcwFDk=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31q05u8n2no6g5p1rg90jbdsgjp4r78o?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "姐妹，为什么我的dp里面，他心思只有开车这一件事……",
+      "dateText": "02-04",
+      "dateAbsolute": "2026-02-03T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "山东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69a8651e0000000011019b2b",
+      "isReply": false,
+      "author": {
+        "name": "小辞",
+        "userId": "5e0f3f9b000000000100224b",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5e0f3f9b000000000100224b?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABdpObJ2ZvDSHbZYM26QC9PyYO2gp9yndTRwsIqcSnX08=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31t3d70mkm85g5ngf7udg88ibv73ikvg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "一上来就这样吗[呃R]",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/1f5ddd24f715b342d453ba6ec3d46210/comment/1040g2h031ta4ir6h5m605ngf7udg88ibejoos50!nc_n_webp_mw_1"
+      ],
+      "dateText": "03-05",
+      "dateAbsolute": "2026-03-04T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69f7d6ca000000002a02e58e",
+      "isReply": false,
+      "author": {
+        "name": "小梅妈妈（家有三宝）",
+        "userId": "5d4434510000000016016f80",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5d4434510000000016016f80?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABG4RgVbEoshvYdeTDPqzgVyPZSbWh1aMZtigAu-TER_M=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31piv0tnb4g005na46h8lirs0ebd7738?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "感谢老师！",
+      "dateText": "05-04",
+      "dateAbsolute": "2026-05-03T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69f32443000000002702c378",
+      "isReply": false,
+      "author": {
+        "name": "暗点秦夫人（爱🚗）",
+        "userId": "61aad2be00000000100065af",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/61aad2be00000000100065af?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB8sPzFhApAgMVk3u6qbTpYYAFqWCqjE6OxHnJkZEKutw=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3169fmuie0k6g5odaqav40pdfvqh68fo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "香得很嘞！谢谢老师",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/255c736e36c0b695ed2a46d697fccc38/comment/1040g2h031vj1jf7bjm405odaqav40pdfp9htu4o!nc_n_webp_mw_1"
+      ],
+      "dateText": "04-30",
+      "dateAbsolute": "2026-04-29T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "贵州",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6934699c000000001d01cd53",
+      "isReply": false,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "分享一个好笑的，我今天跟我朋友说🚗最适合当爸爸。我朋友那做他娃是不是就不能考公了？于是，我问了彻子哥还是一如既往的霸气啊！",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/074f130f23a3f47b387ec304fa8036d6/comment/1040g2h031pos4c9i4m004a9cljapioc35ce39uo!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-07",
+      "dateAbsolute": "2025-12-06T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "699ef54b0000000018022987",
+      "isReply": false,
+      "author": {
+        "name": "暮雨",
+        "userId": "5a6044a911be1006d4d527ed",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5a6044a911be1006d4d527ed?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABvnILCs_FUMUTVXtukNtLT3oEWyMqSiduCxwfzgeaBm4=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/66536c31d0a6d335db251ec0.jpg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "@问一问 提取文字",
+      "dateText": "02-25",
+      "dateAbsolute": "2026-02-24T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "浙江",
+      "likeCount": 0,
+      "replyCount": 5,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "699ef5b600000000080308d7",
+      "parentId": "699ef54b0000000018022987",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "提取成功了吗？我很好奇！字数有点点多",
+      "dateText": "02-25",
+      "dateAbsolute": "2026-02-24T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "693ad99f000000003900a3bf",
+      "isReply": false,
+      "author": {
+        "name": "猫猫祟祟",
+        "userId": "5b8a4916a6b17800017014e8",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b8a4916a6b17800017014e8?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABb9uwyEFRLpIGHcwaxk6KPWxD82X_GSljvSqrizqvVZw=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31vlf1ed22q6g4anqdp4hc578u2i61no?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "老师你太伟大了",
+      "dateText": "2025-12-11",
+      "dateAbsolute": "2025-12-10T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "河南",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6938326d000000001d0246ec",
+      "isReply": false,
+      "author": {
+        "name": "Violetta",
+        "userId": "5b3754574eacab7ef0d462ed",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b3754574eacab7ef0d462ed?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABtBzF-Q46_krnmrW3pz15hqw7_qQaoMObFjXx4JgGG4o=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31m25t6t750004a6n97a5eondjg0mej0?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师！",
+      "dateText": "2025-12-09",
+      "dateAbsolute": "2025-12-08T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "陕西",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6933df02000000001600e32b",
+      "isReply": false,
+      "author": {
+        "name": "清濛",
+        "userId": "5f4b8aa600000000010083af",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f4b8aa600000000010083af?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABaiGtpw76IaGDMqgecrNA1crpq6ulc3-y0R-_dHYBZsU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/5f4b8aa600000000010083af.jpg?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "好厉害",
+      "dateText": "2025-12-06",
+      "dateAbsolute": "2025-12-05T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "陕西",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "693268e00000000039005029",
+      "isReply": false,
+      "author": {
+        "name": "momo",
+        "userId": "60d3d8ee000000000100b1df",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/60d3d8ee000000000100b1df?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABJvw-97RBAEILZ-3Gvbd9TuZFzndI2JL6SR_U10E_bhA=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31nqhiiso6gd05o6jr3n09cevs91uouo?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "谢谢老师",
+      "images": [
+        "http://sns-webpic-qc.xhscdn.com/202605121118/b3de30f5cc4718cf44875e6cf7f98c59/comment/1040g2h031pmthgt6526g5o6jr3n09cevvod2b3o!nc_n_webp_mw_1"
+      ],
+      "dateText": "2025-12-05",
+      "dateAbsolute": "2025-12-04T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "6931b1bc00000000160208df",
+      "isReply": false,
+      "author": {
+        "name": "木宁",
+        "userId": "59e0ec6651783a34ffdb648a",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/59e0ec6651783a34ffdb648a?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB2SaBpttN7e__ulrWCp8qNUjZ4AAaGwMiQphF_I5Ihy4=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31g7kov3a1u6g49t60cm6cp4a53um810?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "我用Gemini试试",
+      "dateText": "2025-12-05",
+      "dateAbsolute": "2025-12-04T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "河南",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69b616820000000016016f11",
+      "isReply": false,
+      "author": {
+        "name": "Ammour",
+        "userId": "5f44c937000000000101ec00",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5f44c937000000000101ec00?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABCYxoKPDKurWs2qpm7U2YBTN2y57orpD69cUdOyV-JvU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3138ev2ckg26g5nq4p4rgbr007kc9rj8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "@豆包 帮我把图中的文字识别下来私发给我",
+      "dateText": "03-15",
+      "dateAbsolute": "2026-03-14T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "贵州",
+      "likeCount": 0,
+      "replyCount": 2,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69b61da6000000001500b99a",
+      "parentId": "69b616820000000016016f11",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "不是……豆包也接入了么？",
+      "dateText": "03-15",
+      "dateAbsolute": "2026-03-14T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69ad757700000000150083ee",
+      "isReply": false,
+      "author": {
+        "name": "Elaine.yu",
+        "userId": "625394af0000000010005ac3",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/625394af0000000010005ac3?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABuXqw2NyyZob3doK2qQ1FwbOnNYjkm1BjWEDHNNLFOZA=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo30n29s3mn5g6g5oijiink0mm3e33i66o?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "@问一问 帮我提取图片里面所有的文字，以便让我复制",
+      "dateText": "03-08",
+      "dateAbsolute": "2026-03-07T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "江苏",
+      "likeCount": 0,
+      "replyCount": 1,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69ad7583000000000d03fe78",
+      "parentId": "69ad757700000000150083ee",
+      "isReply": true,
+      "author": {
+        "name": "问一问",
+        "userId": "68944c1e0000000028001164",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/68944c1e0000000028001164?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABdcF8-JqihRKvez6wK3dq4h3RBD6ewcfg79UVk11LfzU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2f031kojs3241u6g5plr93gmrfe5jkq0gvo"
+      },
+      "content": "好的，已为你提取笔记中的全部文字内容。由于篇幅较长，我将核心信息进行了梳理：\n这篇笔记分享了一个用于AI对话的“秦彻2.0”版prompt，旨在模拟角色“秦彻”与用户进行日常对话。\n核心任务：AI需扮演“秦彻”，根据其背景和性格，用其口吻进行线上日常对话模拟。\n角色设定：秦彻是28岁的暗点组织首领，真实身份是来自菲罗斯星的罪犯。他自信、强大、危险，但对“我”会展露柔和一面。\n生活作息：作息与首领身份绑定，多在深夜处理事务。有拳击、听古典音乐等习惯，不喜欢甜食，偏好酸味。\n性格与对话：极度自信，喜欢掌控局势，对无聊事物没有耐心。对话风格应低沉、沉稳、带笑，充满自信、掌控和暧昧感。\n使用建议：作者建议用户可以根据自己的喜好，增删语录来优化AI的回复。如果对话不满意，可以重开窗口。 ...展开",
+      "dateText": "03-08",
+      "dateAbsolute": "2026-03-07T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69c2812a000000000f0270c1",
+      "isReply": false,
+      "author": {
+        "name": "煤有猫",
+        "userId": "68023b0f000000000a03d56c",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/68023b0f000000000a03d56c?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=AB3b33ddYqCCYqxD3qa4mfW-3F6pDRVA9R4ZzmrCnElZw=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tv9sloan86g5q027c7inlbc03r6920?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "@煤有猫",
+      "dateText": "03-24",
+      "dateAbsolute": "2026-03-23T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "安徽",
+      "likeCount": 0,
+      "replyCount": 2,
+      "isAuthor": false,
+      "isPinned": false
+    },
+    {
+      "id": "69c2816c0000000016014dd9",
+      "parentId": "69c2812a000000000f0270c1",
+      "isReply": true,
+      "author": {
+        "name": "八百标兵暖被窝",
+        "userId": "5b65d5990c8f5d0001066183",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b65d5990c8f5d0001066183?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABIJ529l9vYwOXa5oA_bIT7Yb1AcjtWGHBN5slObLdUPU=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tt43siv6u004a9cljapioc31ern0h8?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "怎么还可以艾特自己",
+      "dateText": "03-24",
+      "dateAbsolute": "2026-03-23T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "广东",
+      "likeCount": 1,
+      "replyCount": 0,
+      "isAuthor": true,
+      "isPinned": false
+    },
+    {
+      "id": "69356abb0000000038028d4c",
+      "isReply": false,
+      "author": {
+        "name": "嗯？",
+        "userId": "5b4c521511be106705b2ffab",
+        "profileUrl": "https://www.xiaohongshu.com/user/profile/5b4c521511be106705b2ffab?channel_type=web_search_result_notes&parent_page_channel_type=web_user_board&xsec_token=ABq9lGqGBd06AdhGgY0vbyogY1KPPfMGyE2vNbs0So8QI=&xsec_source=pc_comment",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31vl4qoso2g6g4a76pr91bvtb2ki6s80?imageView2/2/w/120/format/jpg|imageMogr2/strip"
+      },
+      "content": "@云祈",
+      "dateText": "2025-12-07",
+      "dateAbsolute": "2025-12-06T16:00:00.000Z",
+      "dateEstimated": true,
+      "location": "湖北",
+      "likeCount": 0,
+      "replyCount": 0,
+      "isAuthor": false,
+      "isPinned": false
+    }
+  ],
+  "exportedAt": "2026-05-12T03:18:25.861Z"
+}
