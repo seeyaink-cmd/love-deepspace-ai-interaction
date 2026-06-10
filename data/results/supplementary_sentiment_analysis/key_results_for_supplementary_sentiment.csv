@@ -1,0 +1,6 @@
+﻿result_type,result
+data_overview,The supplementary sentiment analysis included 59 discussion threads and 2495 text units.
+method,Dominant sentiment method used: dictionary_fallback.
+sentiment_distribution,Positive threads: 16/59; negative threads: 2/59; mixed/neutral threads: 41/59.
+sentiment_score,Mean thread-level positive sentiment score: 0.560.
+parasocial_or_interaction_presence,Parasocial relationship or interaction expressions appeared in 57/59 threads (96.6%).

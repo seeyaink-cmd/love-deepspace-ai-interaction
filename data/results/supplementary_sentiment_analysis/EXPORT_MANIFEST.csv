@@ -1,0 +1,15 @@
+﻿file_type,path
+thread_level_sentiment_csv,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\sentiment_thread_level_dataset.csv
+text_unit_sentiment_csv,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\sentiment_text_unit_dataset.csv
+sentiment_label_summary_csv,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\sentiment_label_summary.csv
+sentiment_score_summary_csv,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\sentiment_score_summary.csv
+presence_summary_csv,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\presence_summary.csv
+sentiment_expression_correlation_csv,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\sentiment_expression_correlation_results.csv
+sentiment_by_expression_presence_csv,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\sentiment_by_expression_presence.csv
+keyword_dictionaries_csv,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\keyword_dictionaries_used.csv
+key_results_csv,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\key_results_for_supplementary_sentiment.csv
+excel_workbook,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\SUPPLEMENTARY_SENTIMENT_ANALYSIS_RESULTS.xlsx
+figure_1,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\figures\figure1_thread_sentiment_label_distribution.png
+figure_2,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\figures\figure2_positive_score_distribution.png
+figure_3,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\figures\figure3_sentiment_vs_expression_count.png
+figure_4,C:\Users\Siya\Desktop\love-deepspace-ai-interaction\results\supplementary_sentiment_analysis\figures\figure4_sentiment_by_expression_presence.png

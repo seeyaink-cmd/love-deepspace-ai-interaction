@@ -1,0 +1,6 @@
+﻿variable_1,variable_2,spearman_rho,p_value
+mean_positive_score,parasocial_relationship_expression_count,0.13654760128195265,0.3024278963221679
+mean_positive_score,interaction_social_presence_count,-0.06166909628173656,0.6426504181943323
+mean_positive_score,parasocial_or_interaction_count,0.01184410881749448,0.929055788152113
+positive_unit_ratio,parasocial_or_interaction_count,0.14175706992493153,0.2841788349360879
+negative_unit_ratio,parasocial_or_interaction_count,0.25021303505311904,0.055962731593815415
